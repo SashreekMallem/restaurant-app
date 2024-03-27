@@ -24,3 +24,5 @@ dist/
 # OS files
 
 # Build files
+
+*.swp
