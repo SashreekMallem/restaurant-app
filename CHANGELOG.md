@@ -20,3 +20,14 @@
 
 ### Changed
 - Updated dependencies
+
+## [2025-06-10] - Version Update
+
+### Added
+- Additional functionality
+
+### Fixed
+- Compatibility issues
+
+### Changed
+- Improved documentation
