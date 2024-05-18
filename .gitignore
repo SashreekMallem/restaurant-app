@@ -36,3 +36,5 @@ dist/
 *.swp
 
 .idea/
+
+# OS files
