@@ -38,3 +38,5 @@ dist/
 .idea/
 
 # OS files
+
+node_modules/
