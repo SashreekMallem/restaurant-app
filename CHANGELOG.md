@@ -31,3 +31,14 @@
 
 ### Changed
 - Improved documentation
+
+## [2025-06-10] - Version Update
+
+### Added
+- Improved performance
+
+### Fixed
+- Performance optimizations
+
+### Changed
+- Code refactoring
