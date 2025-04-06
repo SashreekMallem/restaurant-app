@@ -58,3 +58,15 @@
 
 ### Low Priority
 - [ ] Code cleanup
+
+## TODO Items - Updated 2025-06-10
+
+### High Priority
+- [ ] Implement user authentication
+- [ ] Enhance security
+
+### Medium Priority  
+- [ ] Optimize database queries
+
+### Low Priority
+- [ ] Improve styling
