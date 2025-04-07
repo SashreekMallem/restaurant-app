@@ -64,3 +64,14 @@
 
 ### Changed
 - Updated dependencies
+
+## [2025-06-10] - Version Update
+
+### Added
+- Enhanced user experience
+
+### Fixed
+- UI improvements
+
+### Changed
+- Code refactoring
