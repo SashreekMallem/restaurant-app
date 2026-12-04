@@ -21,7 +21,7 @@ Companion data file: `us_vc_accelerators.csv` in this folder. It has 568 rows, o
 ## Q1. Which cohorts ran in Dec 2023 – Dec 2026, when, how big, and on what terms? (program profiles)
 
 ### Takeaway
-Six of the seven programs ran cohorts in the window; for HF0 only one company could be placed in an in-window batch. Their size and openness vary widely:
+All seven programs ran cohorts in the window, though for HF0 only one company could be placed in an in-window batch. Their size and openness vary widely:
 - **a16z speedrun** ran 6 residencies (SR002–SR007). Cohorts grew from about 25–35 companies to about 80, and the program moved from games to general AI.
 - **PearX** ran 5 cohorts (S24, W25, S25, W26, S26) of 16–25 companies each.
 - **AI Grant** ran batches 3 and 4 (36 companies) and has not opened a batch 5.
@@ -45,7 +45,7 @@ Six of the seven programs ran cohorts in the window; for HF0 only one company co
 | Undated | a16z's games speedrun page cites $750K per company. | [a16z.com/games/speedrun](https://a16z.com/games/speedrun) (search snippet) |
 
 **Focus**
-- **SR005 (2025):** speedrun widened explicitly beyond games. The SR005 call listed "AI-first creative tools, AI agents that augment human labor, AI consumer apps, AI marketing tools…games and virtual worlds" ([a16z SR005 post](https://applications-for-sr005-are-officially-open.invalid) — see the SR005 post linked above).
+- **SR005 (2025):** speedrun widened explicitly beyond games. The SR005 call listed AI-first creative tools, AI agents that augment human labour, AI consumer apps, AI marketing tools, real-time collaboration, games and virtual worlds, 3D/multiplayer engines and identity/avatar/streaming tools (paraphrased) ([a16z SR005 post](https://a16z.com/applications-for-sr005-are-officially-open/)).
 - **Mar 2025:** the "Meet the new a16z speedrun" post rebranded it for "technology and entertainment startups alike" and gave it a new home at speedrun.a16z.com ([a16z, Mar 12 2025](https://a16z.com/meet-the-new-a16z-speedrun/)).
 - **Today:** the FAQ says it invests "across almost every sector" and names AI, robotics, fintech, consumer, B2B and security ([speedrun FAQ](https://speedrun.a16z.com/faq)).
 
@@ -62,7 +62,7 @@ Six of the seven programs ran cohorts in the window; for HF0 only one company co
 | SR003 | 12 weeks from Jul 29 2024; LA program Jul 29 – Oct 20 2024; Demo Day during SF Tech Week | 37 (aggregator) | 32 | [startupintros SR003](https://startupintros.com/news/2024-10-08-a16z-speedrun-sr003) (search snippet) |
 | SR004 | Jan 6 – Mar 23 2025, San Francisco; Demo Day in GDC week | "about 42" (aggregator) | 42 | [startupintros SR004](https://auth.startupintros.com/news/2025-03-18-a16z-speedrun-sr004) (search snippet) |
 | SR005 | Jul 28 – Oct 10 2025, Los Angeles | "just over 60 startups" from "over 10,000" applicants | 59 | [a16z SR005 post](https://a16z.com/applications-for-sr005-are-officially-open/); [speedrun Substack, Aug 6 2025](https://speedrun.substack.com/p/scenes-from-sr-kickoff-week) |
-| SR006 | late Jan – Apr 2026, San Francisco (start Jan 26 2026 per CityBiz) | "just over 70 startups" from "over 19,000" applicants | 59 | [a16z SR006 post](https://a16z.com/a16z-speedrun-application-winter-spring-2026/); [Substack, Feb 5 2026](https://speedrun.substack.com/p/scenes-from-sr006-kickoff-week); [CityBiz](https://www.citybiz.co/?p=738335) |
+| SR006 | "late January through April 2026", San Francisco (start Jan 26 2026 per CityBiz) | "just over 70 startups" from "over 19,000" applicants per a16z; 36Kr says 60 were selected (conflict) | 59 | [a16z SR006 post](https://a16z.com/a16z-speedrun-application-winter-spring-2026/); [Substack, Feb 5 2026](https://speedrun.substack.com/p/scenes-from-sr006-kickoff-week); [CityBiz](https://www.citybiz.co/?p=738335); [36Kr](https://36kr.com/p/3786499459685632) |
 | SR007 | Jul 27 – Oct 11 2026; Demo Day Oct 6; kickoff in LA, residency in SF | "just over 80 startups" from "over 30,000 teams" | 79 | [a16z SR007 page](https://a16z.com/applications-for-a16z-speedrun-sr007-are-now-open/); [Substack, Aug 5 2026](https://speedrun.substack.com/p/scenes-from-sr007-kickoff-week) |
 | SR008 (excluded) | Feb 1 – Apr 18 2027; office access from Nov 9 2026; applications closed Nov 1 2026 | — | not public | [speedrun FAQ](https://speedrun.a16z.com/faq) |
 
@@ -75,8 +75,8 @@ Six of the seven programs ran cohorts in the window; for HF0 only one company co
 
 **Notable companies (directory one-liners; traction figures are self-reported)**
 - **FLORA** (SR004, New York): "Cursor for Creatives", an agentic creative-workflow tool. a16z cites it as a speedrun success ([directory](https://speedrun.a16z.com/companies/flora); [a16z](https://a16z.com/applications-for-a16z-speedrun-sr007-are-now-open/)).
-- **Hedra** (SR002, San Francisco): originally known for AI character video. It now describes itself as a "research and infrastructure company for multimodal and physical AI" ([directory](https://speedrun.a16z.com/companies/hedra)).
-- **k-ID** (SR002, Singapore; team of 50): age-appropriate tools and compliance for kids in games ([directory](https://speedrun.a16z.com/companies/k-id)).
+- **Hedra** (SR002, San Francisco): describes itself as a "research and infrastructure company for multimodal and physical AI" that trains and serves customer-owned models ([directory](https://speedrun.a16z.com/companies/hedra)).
+- **k-ID** (SR002, Singapore; team of 50): "compliance infrastructure for the age-adaptive internet". It provides age assurance and regulatory compliance for games, social media and consumer-AI platforms across 200+ jurisdictions ([directory](https://speedrun.a16z.com/companies/k-id)).
 - **Smart Bricks** (SR006): "Applied AI Lab for Real Estate. $12M annualized revenue run-rate" ([directory](https://speedrun.a16z.com/companies/smart-bricks)).
 - **Abliteration.ai** (SR007): "Unrestricted LLMs for cybersecurity, agent testing, and defense—$7M ARR" ([directory](https://speedrun.a16z.com/companies/abliteration)).
 - **Zingroll** (SR005): AI-generated movie and series streaming platform claiming 150M+ organic views ([directory](https://speedrun.a16z.com/companies/zingroll)).
@@ -90,7 +90,7 @@ Six of the seven programs ran cohorts in the window; for HF0 only one company co
 - **Current PearX page:** "$500K–$2M" per company, with a target of "7% ownership in most companies". Cohorts are "no more than ~25 companies", and programs run 12 weeks: winter from January to April, summer from July to October. Teams must relocate to the SF Bay Area. The page also lists $4.5M in credits and deals, a dedicated recruiter and up to 6 months in Pear Studio ([pear.vc/pearx](https://pear.vc/pearx/)).
 - **Earlier posts:** application posts cited "$250k and $2M" per company ([W25 post](https://pear.vc/pearx-w25-applications-are-now-open/); [S26 post](https://pear.vc/pearx-s26-applications/)). PearX was a 14-week program in 2024 ([Camp Pear S24](https://pear.vc/camp-pear-pearx-s24/)) and 12 weeks from S25 on ([S25 post](https://pear.vc/pearx-s25-applications-are-now-open/)).
 - **Outcomes Pear claims:** "80% of teams raise from institutional investors" and "16 companies valued at $100M+" ([pear.vc/pearx](https://pear.vc/pearx/)).
-- **Pear Fund V:** $333M, announced Oct 14 2026 ([Pear](https://pear.vc/pear-fund-v/)).
+- **Pear Fund V:** $333M, announced Oct 14 2026 ([Pear](https://pear.vc/pear-fund-v/); [Business Wire via Morningstar](https://www.morningstar.com/news/business-wire/20261014575623/pear-vc-raises-333m-fund-v-to-double-down-on-finding-founders-before-the-market-does)).
 
 **Cohorts in the window.** No PearX W24 Demo Day appears among Pear's event pages; Pear lists S23, then S24. I therefore treat S24 as the first in-window cohort ([Pear events API listing](https://pear.vc/events/pear-vc-pearx-s24-virtual-demo-day/)).
 
@@ -117,6 +117,8 @@ The TechCrunch Oct 2026 article says only "latest PearX demo day"; the image fil
 
 #### AI Grant (Nat Friedman & Daniel Gross)
 
+**Run by:** Hersh Desai and Lenny Bogdonoff; Nat Friedman and Daniel Gross "have invested $10M in AI Grant" ([aigrant.com](https://aigrant.com/)).
+
 **Terms:** "$250,000 on an uncapped SAFE" (a "no cap, no discount MFN SAFE"), "$350,000 in Azure credits + $250,000 in additional credits", a Summit in San Francisco and an invite-only Demo Day. The site currently reads "Applications for Batch 4 are closed" ([aigrant.com](https://aigrant.com/)).
 
 **Batches in the window**
@@ -128,7 +130,7 @@ The TechCrunch Oct 2026 article says only "latest PearX demo day"; the image fil
 **Themes and notable companies (all from [aigrant.com](https://aigrant.com/); descriptions from company websites)**
 - **Agent and dev infrastructure:** Browserbase (browser infrastructure for AI agents), Vapi (voice-agent API), Momentic (AI QA), Hamming (testing for voice agents), Reworkd (web extraction).
 - **Models and research:** Goodfire (interpretability lab), Inception Labs (diffusion LLMs), Silurian (weather foundation models), Artificial Analysis (independent model benchmarks), Haize Labs (AI red-teaming).
-- **Applied AI:** Granola (AI meeting notepad), Juicebox (AI recruiting), Didero (AI procurement agents), Consensus (AI research search), Matic Robots (home robots), K-Scale Labs (consumer humanoids).
+- **Applied AI:** Granola (AI meeting notepad), Juicebox (AI recruiting), Didero (autonomous supply chains), Consensus (AI research search), Matic Robots (autonomous indoor robots), K-Scale Labs (consumer humanoids).
 - **Overlap:** Goodfire also appears in SPC's portfolio ([SPC](https://www.southparkcommons.com/companies/goodfire)).
 
 #### Alchemist Accelerator (alchemist.vc)
@@ -151,7 +153,7 @@ The TechCrunch Oct 2026 article says only "latest PearX demo day"; the image fil
 How the class assignment works:
 - The public API exposes 513 companies across all 42 classes ([portfolio API](https://vault.alchemistaccelerator.com/api/v1/alchemist_companies?include=aclass&fields[alchemist_classes]=number&filter[aclass.class_type:eq]=alchemist&page[size]=112)).
 - Its "Demo Day" filter (`aclass_tracks_rel`) also attaches 33 older alumni to in-window Demo Days. Examples: NachoNacho (Class 23) at Classes 35 and 40, and Frontier Bio (Class 24) at Classes 38, 39 and 42. I treated these as alumni re-presenting, not new cohort members, and left them out of the CSV.
-- About 20 in-window companies are also tagged to the next Demo Day (for example Glidely, Havilo.ai and PayCare AI: primary Class 40, also at Class 41). I kept their primary class.
+- 28 of the 122 in-window companies are also tagged to another Demo Day (for example Glidely, Havilo.ai and PayCare AI: primary Class 40, also at Class 41). I kept their primary class.
 
 **Themes.**
 - **Enterprise AI:** 100 of 122 rows were classified as AI.
@@ -215,7 +217,7 @@ The only in-window companies Neo itself names are from the 2024 cohort: "startup
 - **Access:** hf0.com returned HTTP 403/429 to automated requests, so no roster could be read.
 
 ### Inferences
-- speedrun's move from games to AI was not gradual. The big break falls between SR004 (31% games-tagged) and SR005 (7%), matching the March 2025 rebrand and the SR005 terms change to "up to $1M". Cohort size more than doubled from SR004 (~42) to SR007 (~80).
+- speedrun's move from games to AI was not gradual. The big break falls between SR004 (31% games-tagged) and SR005 (7%), matching the March 2025 rebrand and the SR005 terms change to "up to $1M". Cohort size nearly doubled from SR004 (~42) to SR007 (~80).
 - Investment terms converged on large pre-seed checks:
   - speedrun: $500K for 10% + $500K follow-on.
   - SPC: $400K for 7% + $600K.
@@ -264,7 +266,11 @@ The CSV holds 568 company rows. Each row is backed by the program's own director
 
 **Status checks (2026-12-04)**
 - 517 rows are Active (website live), 41 Unknown, 7 Inactive and 3 Acquired.
-- The 7 Inactive rows show expired, unconnected or for-sale domains: clementine.games, firstdayentertainment.net, edgar.co, neonwild.com (all speedrun SR002/SR004); sparkspace.ai (speedrun); matrices.app and womplabs.ai (AI Grant Batch 3).
+- The 7 Inactive rows show expired, unconnected, suspended or for-sale domains:
+  - speedrun SR002: Clementine (clementine.games), First Day Entertainment (firstdayentertainment.net), Neon Wild (neonwild.com).
+  - speedrun SR003: Spark Space (sparkspace.ai).
+  - speedrun SR004: Edgar (edgar.co).
+  - AI Grant Batch 3: Matrices (matrices.app), Womp Labs (womplabs.ai).
 
 **Companies in more than one program**
 - Echo Chunk, Hatsu Labs and PartyHat: speedrun and SPC.
@@ -313,10 +319,10 @@ AI dominates every program. 85% of all rows are AI-native, and AI Grant, PearX S
   | Food/restaurant | 2 |
 
   Source: CSV built from the program directories cited above.
-- **"AI workforce for X" in speedrun SR006–SR007 one-liners:**
+- **"AI workforce for X" in speedrun SR005–SR007 one-liners:**
   - Grove Tax: "AI Workforce for Tax Firms".
   - Quanto: AI workforce for accounting firms.
-  - Kintow: "AI Accounting Firm for Restaurants".
+  - Kintow (SR005): "AI Accounting Firm for Restaurants".
   - Heavi: "AI workforce for heavy vehicle mechanics".
   - Vela Energy: "The AI Workforce for Power Delivery".
   - Modern Industrials: AI workforce for building-materials distribution.
@@ -333,7 +339,7 @@ AI dominates every program. 85% of all rows are AI-native, and AI Grant, PearX S
 - **Agent infrastructure:**
   - speedrun: Dial (phone numbers for AI agents), AgentCat (observability for agents), Sparta (testing agents against replicas of Stripe, Zendesk and Salesforce), Cube Computer (cloud dev boxes for agents), Kairo (security plane for agents). Source: [speedrun directory](https://speedrun.a16z.com/companies).
   - AI Grant: Browserbase and Hamming ([aigrant.com](https://aigrant.com/)).
-  - SPC: Mesa (versioned filesystem for agents) and Flamecast/Smithery (agent gateway) ([SPC](https://www.southparkcommons.com/companies)).
+  - SPC: Mesa (versioned filesystem for agents) and Flamecast ("the gateway for AI agents") ([SPC](https://www.southparkcommons.com/companies)).
 - **RL environments and training data:**
   - speedrun: Zero Billion (multimodal data and RL envs for frontier labs), Jigsaw (post-training data) ([speedrun directory](https://speedrun.a16z.com/companies)).
   - SPC: Preference Model and Vmax (RL environments), Maxinsights (physical-AI data) ([SPC](https://www.southparkcommons.com/companies)).
@@ -358,8 +364,8 @@ AI dominates every program. 85% of all rows are AI-native, and AI Grant, PearX S
 ### Inferences
 - Program identity is converging. speedrun was a games accelerator in 2024 and by 2026 looks like a general AI accelerator; its SR007 sector mix (AI infra, agents, dev tools, defense) resembles PearX's and SPC's. The remaining differences are cohort size (speedrun ~80, versus ≤25 for PearX and ~10 for HF0), cheque structure, and how public each program is about its companies.
 - Restaurant and food-tech exposure is minimal in these programs: only 2 rows are categorised Food, restaurant & hospitality. Some restaurant-adjacent companies sit in other categories:
-  - Kintow, speedrun SR006: "AI Accounting Firm for Restaurants" ([directory](https://speedrun.a16z.com/companies/kintow)).
-  - Anchr, speedrun SR007: "AI Operating System For Food Distributors" ([directory](https://speedrun.a16z.com/companies/anchr)).
+  - Kintow, speedrun SR005: "AI Accounting Firm for Restaurants" ([directory](https://speedrun.a16z.com/companies/kintow)).
+  - Anchr, speedrun SR005: "AI Operating System For Food Distributors" ([directory](https://speedrun.a16z.com/companies/anchr)).
   - TrueMeter, PearX W25: utility-cost management that started with restaurant chains ([Pear](https://pear.vc/true-meter-seed-round/)).
   - ZeeHub AI, Alchemist Class 39: supplier compliance in food manufacturing (Vault API).
   - Mahmi Bio, Alchemist Class 41: allergen-safe protein ingredients (Vault API).
@@ -378,7 +384,7 @@ Coverage is near-complete for AI Grant and high for a16z speedrun. It is moderat
 
 | Program | Rows in CSV | Announced / estimated total for in-window cohorts | Coverage | Basis |
 |---|---|---|---|---|
-| a16z speedrun | 296 (SR002 25, SR003 32, SR004 42, SR005 59, SR006 59, SR007 79) | ≈ 330–335 (SR002 ~35, SR003 37, SR004 ~42, SR005 "just over 60", SR006 "just over 70", SR007 "just over 80") | ≈ 89% | [directory API](https://speedrun.a16z.com/_site/api/companies?cohort=SR006); Substack posts and startupintros as cited in Q1 |
+| a16z speedrun | 296 (SR002 25, SR003 32, SR004 42, SR005 59, SR006 59, SR007 79) | ≈ 320–335 (SR002 ~35, SR003 37, SR004 ~42, SR005 "just over 60", SR006 "just over 70" per a16z or 60 per 36Kr, SR007 "just over 80") | ≈ 89–92% | [directory API](https://speedrun.a16z.com/_site/api/companies?cohort=SR006); Substack posts and startupintros as cited in Q1 |
 | AI Grant | 36 (B3 19, B4 17) | 36 listed on the official site | 100% of the official list | [aigrant.com](https://aigrant.com/) |
 | Alchemist | 122 (Classes 35–42) | Not published per class. Class 41 = 44 (lookbook), versus 29 found. If other classes are ~25–45, the total is ≈ 200–300. | ≈ 40–60% overall; Class 42 ≈ 10% | [classes API](https://vault.alchemistaccelerator.com/api/v1/alchemist_classes/available/classes); [Class 41 lookbook API](https://vault.alchemistaccelerator.com/api/v1/alchemist_companies_lookbook?page[size]=20&filter[aclass.class_type:eq]=alchemist&filter[aclass.number:eq]=41) |
 | South Park Commons | 94 (8 confirmed Founder Fellows + 86 site-year 2024–26 portfolio companies) | No fellowship totals published | Cannot be estimated; likely most public in-window SPC investments are captured, but Fellowship membership is confirmed for only 8 | [SPC companies](https://www.southparkcommons.com/companies) |
