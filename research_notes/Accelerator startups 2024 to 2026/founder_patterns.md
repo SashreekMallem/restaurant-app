@@ -45,7 +45,7 @@ The default YC company in 2024–2026 is a two-founder, technical team. About 61
 - **Founders per company.**
   - 372 of the 374 sampled companies list founders: 734 founders in total, a mean of 1.97 and a median of 2 per company ([sample CSV](founder_patterns.csv)).
   - Distribution: 1 founder 22%, 2 founders 61%, 3 founders 15%, 4 or more 2% ([sample CSV](founder_patterns.csv)).
-  - Two of the 374 pages (both 2026 hardware/defense) listed no founders at all ([sample CSV](founder_patterns.csv)).
+  - Two of the 374 pages listed no founders at all: one X26 hardware company and one F26 infra company ([sample CSV](founder_patterns.csv)).
 - **Adjusted solo rate.**
   - Of the 82 companies with a single listed founder, 19 have bios using co-founder language ("co-founder", "my co-founders"). Excluding these leaves an adjusted solo-founder rate of about 17% overall: 23% in 2024, 14% in 2025 and 16% in 2026 ([sample CSV](founder_patterns.csv)).
   - Comparison: YC partners said in September 2026 that the solo-founder share has risen from about 5% to "over 18–19%" ([Summify summary of YC Lightcone](https://summify.io/discover/the-state-of-startups-in-2026-yslXlV)). The Paper summarises it as "quietly approaching one-fifth" ([The Paper](https://m.thepaper.cn/newsDetail_forward_34111547)).
@@ -54,7 +54,7 @@ The default YC company in 2024–2026 is a two-founder, technical team. About 61
 - **Pre-window baseline.** For S23, Rebel Fund put the average at about 2.25 co-founders per startup and described a consistent bias against solo founders ([Jared Heyman, S23 analysis, via search excerpt](https://jaredheyman.medium.com/on-the-y-combinator-summer-2023-batch-986f38cc3f56)). The page itself was blocked (HTTP 403), so this figure is unverified.
 - **Technical founder.**
   - 86% of all sampled companies (95% CI 83–89%) have an identifiable technical founder, through a CTO or engineering title or engineering, CS, ML or science background in the bio. That is 98% of companies where it could be judged (323 yes, 8 no, 43 unknown) ([sample CSV](founder_patterns.csv)).
-  - Every one of the 8 "no" companies is a single listed non-technical founder (PM, consultant, designer or operator) ([sample CSV](founder_patterns.csv)).
+  - Seven of the 8 "no" companies list a single non-technical founder (PM, consultant, designer or operator). The eighth lists two founders with business, music and sports backgrounds ([sample CSV](founder_patterns.csv)).
   - Rebel Fund says the "technical" founder group has "really taken over since 2023" ([Jared Heyman, "On the new Y Combinator", via search excerpt](https://jaredheyman.medium.com/on-the-new-y-combinator-3c28e548896c)).
 - **Team size (headcount, population of 2,063 companies, yc-oss `team_size`).**
   - Median headcount was 4 in 2024 and 2025 and 3 in 2026. It was 2 in F26 ([yc-oss F26](https://yc-oss.github.io/api/batches/fall-2026.json)).
@@ -127,7 +127,7 @@ Weighting by batch size changes none of these by more than 1 point ([sample CSV]
   - Only 193 companies (52%) name any school.
   - Among those, 48% name one of Stanford, MIT, Berkeley, Harvard or CMU (25% of all companies).
   - 74% name a school from a top-21 US research-university list (38% of all).
-  - 25% name a non-US school such as Waterloo, an IIT, Oxford, Cambridge, Imperial, ETH or KTH (13% of all) ([sample CSV](founder_patterns.csv)).
+  - 33% name a non-US school such as Waterloo, an IIT, Oxford, Cambridge, Imperial, Toronto, ETH or KTH (64 companies, 17% of all) ([sample CSV](founder_patterns.csv)).
 - **Published school comparisons.**
   - Extruct counts Berkeley 30, Stanford 22 and Harvard 18 founders in W26, about 16% of founders ([Extruct W26](https://www.extruct.ai/research/ycw26/)).
   - For S25 it lists Berkeley 7, Michigan 6, Stanford 5, Dartmouth 5, Wharton 4, TUM 3, Toronto 3 and Harvard 3 among 231 founders ([Extruct S25](https://www.extruct.ai/research/ycs25/)).
@@ -231,8 +231,8 @@ About half of companies where it can be judged have a founder with strict domain
 - **Examples of outsiders accepted**, with no industry background in the bios ([sample CSV](founder_patterns.csv)):
   - A litigation document-review company founded by former Netflix/Airbnb product and Chime engineering leads (Abel, W24).
   - A plaintiff-law-firm growth platform led by a former Azure storage architect (Mimos, S25).
-  - A dental front-office agent built by recent graduates (Patientdesk.ai, W26).
-  - A police-paperwork tool from MIT students (Code Four, X25).
+  - A dental front-office agent from founders whose bios cite exam rankings and degrees but no dental background (Patientdesk.ai, W26).
+  - A police-workflow tool from MIT-educated founders with no policing background in their bios (Code Four, X25).
 - **Insiders by year in vertical AI.** Strict domain expertise among determinable vertical-AI companies was 49% (2024), 30% (2025) and 50% (2026). The 2025 dip coincides with thinner bios ([sample CSV](founder_patterns.csv)).
   - In hardware it held at 62–72% every year.
   - In infra/dev tools it fell from 56% to 31% as the category shifted toward agent infrastructure built by generalist engineers.
@@ -280,8 +280,8 @@ YC 2024–2026 companies are overwhelmingly headquartered in San Francisco: 68% 
   - Extruct X26: 50% US-origin and 50% international, led by the UK (33), India (29), France (21), Canada (17), Germany (14) and Switzerland (10). 91% of international founders work at a US-headquartered company ([Extruct X26](https://www.extruct.ai/research/ycx26/)).
   - About 40% of S25 primary founders are from outside the US, per unnamed estimates ([Catalaize](https://catalaize.substack.com/p/y-combinator-s25-batch-profile-and)).
 - **Education geography in this sample** (a professional-credential proxy, not nationality).
-  - 13% of all companies, and 25% of those naming a school, name a non-US university: Waterloo 15, IITs 12, Oxford 11, Cambridge 8, Imperial 6, ETH 4, KTH 3, Polytechnique 3 ([sample CSV](founder_patterns.csv)).
-  - 79–88% of these companies are nonetheless US-headquartered.
+  - 17% of all companies (64), and 33% of those naming a school, name a non-US university: Waterloo 15, IITs 12, Oxford 11, Cambridge 8, Imperial 6, ETH 4, Toronto 4, KTH 3, Polytechnique 3 ([sample CSV](founder_patterns.csv)).
+  - 72% of these companies (46 of 64) are nonetheless US-headquartered ([sample CSV](founder_patterns.csv)).
 - **Relocation norms.**
   - Garry Tan said in January 2024 that "you sort of have to be in San Francisco". YC "highly encourages" founders to live near its Dogpatch office, and claims SF-built startups do better ([Fortune, 2024-01-12](https://fortune.com/2024/01/12/garry-tan-founders-y-combinator-headquarters)).
   - The batch is run in person in San Francisco ([Forbes Australia, 2024-04-24](https://www.forbes.com.au/covers/innovation/y-combinator-startup-factory/)).
