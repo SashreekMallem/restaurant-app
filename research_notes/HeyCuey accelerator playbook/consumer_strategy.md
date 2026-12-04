@@ -11,7 +11,7 @@ Analysis date: 2026-12-04. **This note replaces [fundable_strategy.md](fundable_
 - Notch notifications for agent Approve/Deny and items needing you; hidden on screen share.
 - Runs no AI of its own. Today it connects to Claude Code, Cursor, Codex, Copilot, Gemini or Antigravity.
 - **Core value proposition (founder clarification, authoritative):** users should not pay again for tools like Wispr Flow or HeyClicky that use the same underlying models on the backend. "You already pay for ChatGPT/Claude; stop paying for the same AI again." One on-device layer instead of five apps capturing the same mic and screen.
-- Status: solo founder, open to a cofounder, free beta since about late Nov 2026, no public traction.
+- Status: solo founder, open to a cofounder, free beta since about late Nov 2026. **Founder update: no users yet as of 2026-12-04** ("no one uses it yet"), so the plan in Q11 starts from zero.
 
 **Labels.**
 - Every fact carries an inline source. "(search summary)" marks facts read from a search engine's summary rather than the page itself. "(secondary)" marks blogs or aggregators relaying a primary source I could not open.
@@ -27,7 +27,8 @@ Analysis date: 2026-12-04. **This note replaces [fundable_strategy.md](fundable_
 2. **"Stop paying twice" is real and checkable.** HeyClicky's own privacy policy names OpenAI, Anthropic and Google. Wispr names OpenAI and Anthropic among its text processors. Granola names OpenAI and Anthropic. A typical stack of ChatGPT Plus plus Wispr, Granola and HeyClicky lists at about $69 a month, against about $28 for Plus plus an $8 Cuey Pro. Raycast made the same bet publicly in Sep 2026, which is both validation and competition.
 3. **The objection that will decide the raise is "won't ChatGPT build this?"** OpenAI already ships Record, a Meetings plugin (Pro and Business only), Live Dictation (inside ChatGPT), voice and computer use on desktop. Cuey's defensible gaps are dictation into *any* app, bot-free meetings for Plus and Claude subscribers, on-device privacy and neutrality across vendors. Each gap needs usage proof within 90 days.
 4. **The founder's "good for the vendors" answer to platform risk is the right frame, with corrections** (Q1b). Wispr does send every dictation to the cloud. A screenshot costs Claude 1,300–4,800 input tokens, against roughly 150 for a short text request. So an on-device, on-demand design really does use less of a plan. But HeyClicky also only looks at the screen "when you ask", so Cuey's advantage over it is who pays and where speech runs, not "on demand". The founder's account of Anthropic is half right: the May 13 metered credit was announced, then paused on Jun 15. The best "pay the AI company directly" route today is an API key, which on Claude Max, Ultra and Team now comes with included monthly API credits (Oct 7, 2026).
-5. **Recommended path (R1):** meeting-heavy Mac professionals who already pay for ChatGPT or Claude and at least one add-on. Connect ChatGPT through the official sign-in first. Use dictation as the daily front door, meetings as the reason to pay and screen-ask as the viral demo. Free plus an $8–10 Pro tier, consent-first, distributed through short demo videos and word of mouth among founders and investors. Kill or pivot checkpoints fall at day 45 and day 90.
+5. **Starting from zero users** (founder update; Q11). The plan is 20 hand-onboarded users by about Dec 18, about 100 by an early-January public launch, and several hundred weekly users with retention data in the YC X27 application (about early Feb, unconfirmed). Before that come Vercel X (page says "until Dec 4") and Betaworks' early form, with no angel or fund pitches until there is usage data. Granola and Wispr show that founder-led onboarding of meeting-heavy, AI-paying professionals is the repeatable way to get the first 100–500 users. The 10K–70K-signup viral launches (HeyClicky, Cluely) came from founders with existing audiences.
+6. **Recommended path (R1):** meeting-heavy Mac professionals who already pay for ChatGPT or Claude and at least one add-on. Connect ChatGPT through the official sign-in first. Use dictation as the daily front door, meetings as the reason to pay and screen-ask as the viral demo. Free plus an $8–10 Pro tier, consent-first, distributed through short demo videos and word of mouth among founders and investors. Kill or pivot checkpoints fall at day 45 and day 90.
 
 ---
 
@@ -489,7 +490,7 @@ The closest analog is **HeyClicky**: YC Spring 2026 (Aaron Epstein primary partn
   - (2) usage by investors themselves (Granola, Wispr);
   - (3) open-source DAU plus early revenue (OpenWhispr).
 
-  A solo founder with no traction needs (1) or (2) within 60 days to be competitive. YC accepted HeyClicky at four weeks old on Instagram pull, the clearest proof that this bar is reachable.
+  A solo founder with no traction needs (1) or (2) within 60 days to be competitive. YC accepted HeyClicky at four weeks old on Instagram pull, but its founder already had an audience. With zero users and no audience (founder update), (2) is the realistic route, through founder-led onboarding of investors, founders and operators (Granola, Wispr). Q11 sets out the evidence on how fast each comparable got its first users.
 - **HeyClicky is Cuey's foil and the "why not them?" question** (high confidence). Cuey's answer has three parts:
   - (a) zero inference cost, so a cheaper, unmetered free tier;
   - (b) on-device meeting capture, which HeyClicky explicitly avoids ("doesn't interrupt you" on calls);
@@ -787,7 +788,7 @@ They say they look for **momentum** (launch velocity, visible traction, credible
 |---|---|---|
 | "What do you charge for?" | "Your ChatGPT pays for the thinking; Cuey Pro pays for everything around it: on-device meeting memory, dictation in every app, screen-ask, briefs and recaps. It costs $8, less than any single app it replaces. Raycast made the same split in Sept." | ≥3% free→paid, or ≥8% trial→paid; [x]% of payers cancelled an add-on |
 | "Will the labs allow it at scale?" | "Done right, we're good for them. Today Wispr and HeyClicky pay API prices for cloud speech and models and mark them up inside their own subscription. With Cuey the user's money goes to OpenAI or Anthropic through the plan they already pay for. The constant work (listening, transcribing, speaker labels) runs on the Mac, so the plan is only called when you ask, and we show every call. OpenAI built a program for exactly this (Sept 29), with per-app caps users control; we're [approved / on the waitlist]. Anthropic said in April that subscriptions 'weren't built for' third-party tools and tried, then paused, a metered credit, so we built for metered paths: Claude inside the Claude app, an approval request, and an API-key mode where heavy users pay the AI company directly at their price, not through an app's markup (Max, Ultra and Team plans now include monthly API credits). We support several vendors, so one rule change can't kill us. We never touch credentials." | SIWC approval or a written answer; <10% of active users hitting plan limits; median Cuey usage as a share of a Plus allowance measured; a Claude path non-developers complete; a published fair-use policy |
-| "Won't ChatGPT/Claude build it?" | "They're building their version for their own app and top tiers: Meetings is Pro/Business only; dictation types into ChatGPT, not your email; Claude Meetings is a bot in Meet for Teams. Neither will ever work with the other's subscription or keep audio on-device. Our users [x]% use Cuey daily in apps the labs don't reach, and [y]% connect more than one AI." | D30 ≥20–25%; ≥60% of weekly actives dictate into non-AI apps; a measured multi-AI share |
+| "Won't ChatGPT/Claude build it?" | "They're building their version for their own app and top tiers: Meetings is Pro/Business only; dictation types into ChatGPT, not your email; Claude Meetings is a bot in Meet for Teams. Neither will ever work with the other's subscription or keep audio on-device. Our users [x]% use Cuey daily in apps the labs don't reach, and [y]% connect more than one AI." | Week-4 retention ≥30% in the first cohort (≥15–20% across cohorts by ~Mar 4); ≥60% of weekly actives dictate into non-AI apps; a measured multi-AI share |
 
 - **Candour** (high confidence). Answer 3 is the weakest. If OpenAI brings Meetings and system-wide dictation to Plus, Cuey's differentiation narrows to privacy and multi-vendor support. That is why the plan includes a platform kill criterion.
 
@@ -804,7 +805,7 @@ They say they look for **momentum** (launch velocity, visible traction, credible
 - **Connection:** ChatGPT first through the official sign-in program; Claude through an in-Claude extension plus an approval request; local fallback.
 - **Front doors:** dictation into any app (daily habit, activation); meetings as the paid reason (weekly, differentiated); screen-ask as the viral demo.
 - **Price:** Free + Pro at $8–10 a month or $79–99 a year.
-- **Distribution:** short "I cancelled $X of AI apps" demos, word of mouth among founders and investors, a Product Hunt launch and, if approved, OpenAI's partner directory.
+- **Distribution:** founder-led onboarding of the first 20–100 users from the founder's network, then word of mouth. After that: short demos of moments that combine features ("I cancelled $X of AI apps"), an early-January Show HN, Product Hunt and X launch, and, if approved, OpenAI's partner directory.
 - **Vendor-friendly usage policy (the founder's, adopted):**
   - AI is called only on explicit asks and recaps.
   - Dictation cleanup runs on-device.
@@ -854,8 +855,8 @@ They say they look for **momentum** (launch velocity, visible traction, credible
 
 | Rank | Channel | Why | Proof metric |
 |---|---|---|---|
-| 1 | Short-form video demos (Instagram, TikTok, X) built on the "cancel your AI add-ons" hook, plus creator testimonials | HeyClicky's Instagram pull; Kim's "momentum" | Installs per post; share of signups from social |
-| 2 | Word of mouth among founders and investors | Granola and Wispr playbook; they are meeting-heavy Mac users who pay for AI | Investor and founder users; inbound |
+| 1 | **Founder-led onboarding**, then word of mouth among founders, operators and investors (first 20 → 100 users) | Granola (year-long hand-onboarded beta of ~100–150, mostly VCs) and Wispr (CEO reportedly onboarded the first 500 on Google Meet); these users are meeting-heavy Mac users who pay for AI (Q11) | Onboarded → activated → week-4 retained; invites per user |
+| 2 | Short demo videos (X, LinkedIn, Instagram) of moments that combine features, plus the "cancel your AI add-ons" hook | HeyClicky's 3M-view clip; Kim's "momentum". Upside, not the base case, for a founder with no audience | Installs per post (not views) |
 | 3 | Product Hunt launch in January (the New Year "subscription audit") | Consumer launches matter more here than for dev tools | Day-1 installs, activation |
 | 4 | OpenAI partner directory (if approved); Claude plugins | Distribution where the user already pays | Installs from directory |
 | 5 | Referral programme (a month of Pro per activated invite) | Measurable K-factor | Invites per active user; K |
@@ -896,85 +897,187 @@ They say they look for **momentum** (launch velocity, visible traction, credible
 
 ---
 
-## Q11. Proposed pitch, 90-day plan with consumer metrics tied to investor milestones and deadlines, and kill criteria
+## Q11. Proposed pitch, a 90-day plan from zero users, consumer metric targets for a solo founder, application order and kill criteria
 
 ### Takeaway
-The 90 days run **Dec 5, 2026 to about Mar 4, 2027**:
-- **Days 1–14:** approvals and foundations (OpenAI waitlist, Anthropic request, consent defaults, open download, metrics, entity).
-- **Days 15–30:** a non-developer onboarding rebuild and a private cohort.
-- **Days 31–45:** public launch in early January on the "cancel your AI add-ons" hook; Betaworks Spring application.
-- **Days 46–60:** paywall live; YC X27 application around the estimated early-February deadline.
-- **Days 61–90:** conversion proof, then a $0.75–1.5M pre-seed if the bars are met, plus a speedrun SR009 application.
+**Founder update (authoritative):** Cuey has no users as of 2026-12-04 ("no one uses it yet"). The plan therefore starts from zero, with three milestones:
+- **20 hand-onboarded users** by about Dec 18;
+- **about 100 users** by a public launch in the first full working week of January (Show HN, Product Hunt and X);
+- **several hundred weekly users, with 3–5 weeks of retention data**, in the YC Spring 2027 (X27) application. That deadline is estimated for early February and is unconfirmed.
 
-Kill or pivot checkpoints fall at day 45 and day 90.
+**What comparables show about early users.**
+- *Founder-led onboarding:*
+  - Granola ran a closed beta of about 100–150 users for a year, onboarded by hand and mostly VCs.
+  - Wispr's CEO reportedly onboarded the first 500 users one by one; growth then became about 90% organic.
+- *One viral demo:*
+  - HeyClicky had a 3M-view clip and reached #6 on Product Hunt. Months later it had about 20K downloads and 10K monthly users.
+  - Cluely got about 70K first-week signups from a 10M+ view launch film, with high churn.
+- *Implication:* the viral cases relied on founders with existing audiences and content operations. **A zero-audience solo founder should plan on the founder-led path and treat virality as upside.**
+
+**Application order:**
+1. **Vercel X today**, if still open; its page says "until Dec 4".
+2. **Betaworks early-consideration form** now, and the full Spring application when it opens.
+3. **YC X27** with whatever traction exists. If rejected, reapply to the next batch with progress.
+4. **No angel or fund pitches before usage data.** This is the founder's instruction. Anthology, first-cheque funds and any pre-seed move to after about 4+ weeks of retention data (from mid-February).
 
 ### Cited Findings
-- Calendar:
-  - YC accepts late W27 applications; X27 is estimated for early Feb 2027 (unconfirmed). — [fit_and_pitch.md](fit_and_pitch.md) Q1
-  - Betaworks Spring applications open Dec–Jan. — [Betaworks Camp](https://www.betaworks.com/camp), via [other_programs.md](other_programs.md)
-  - speedrun SR009 starts late July 2027, with out-of-window applications reviewed. — [speedrun FAQ](https://speedrun.a16z.com/faq)
-  - Anthology is rolling with about a 2-week response. — [Menlo](https://menlovc.com/anthology-fund/)
-  - Claude Meetings is free until Feb 10, 2027 (platform clock). — [VentureBeat](https://venturebeat.com/technology/anthropic-brings-claude-into-google-meet-to-draft-documents-and-whiteboards-during-your-meetings)
-- Round norms:
-  - A realistic first round is $500K–$1.5M on a post-money SAFE with an $8–15M cap.
-  - YC is $125K for 7% plus a $375K MFN SAFE; speedrun is $500K for 10%; Betaworks is up to $250K on an uncapped SAFE at a 25% discount plus 5% common.
-  - Sources: [fundraising_mechanics.md](fundraising_mechanics.md) Q1; [other_programs.md](other_programs.md)
-- Growth and retention anchors:
-  - YC W26's average weekly growth was about 14%; PG's guidance is 5–7% a week, with 10% exceptional.
-  - a16z: top consumer apps' D30 is above 30%.
-  - A third-hand dev-tool median is about 30% D7 and 23% D28.
-  - Freemium conversion: 3–5% good, 8–12% great. AI apps' trial-to-paid median: 8.5%.
-  - Sources: [fundraising_mechanics.md](fundraising_mechanics.md) Q2; [TechCrunch on RevenueCat](https://techcrunch.com/2026/03/10/ai-powered-apps-struggle-with-long-term-retention-new-report-shows) (search summary)
-- Company steps (Delaware C-corp, IP assignment, 83(b), trademark check or rename, entity named in the Terms) carry over. — [fundable_strategy.md](fundable_strategy.md) Q5; [legal_and_diligence_risks.md](legal_and_diligence_risks.md) §3, §5
+
+**Calendar and program rules**
+- **Vercel X:**
+  - The official page, fetched Dec 4, 2026, reads "Applications open until Dec 4". The Nov 18 launch post said Nov 29.
+  - Eligibility: "must be a Vercel customer and must not have participated in a traditional VC accelerator or raised an institutional seed round".
+  - Six weeks in person in San Francisco, Jan 19 – Mar 2, 2027; no equity; 40 teams.
+  - Cuey's website is hosted on Vercel.
+  - Sources: [Vercel X](https://vercel.com/x) and [Vercel blog](https://vercel.com/blog/vercel-x), via [other_programs.md](other_programs.md); [heycuey_profile.md](heycuey_profile.md)
+- **Betaworks Camp:** "The next Camp application will open soon, submit your project for early consideration." Spring applications open Dec–Jan; sessions run Mar–May in NYC. — [Betaworks Camp](https://www.betaworks.com/camp), via [other_programs.md](other_programs.md)
+- **YC:**
+  - The X27 deadline is estimated at about early Feb 2027 (unconfirmed). Late W27 applications are accepted.
+  - The form asks "What changed since the previous application?"
+  - Founders accepted on a later try had added 6–12 weeks of measurable change.
+  - Source: [fit_and_pitch.md](fit_and_pitch.md) Q1, Q4
+- **speedrun SR009** starts late July 2027, and out-of-window applications are reviewed. **Anthology** is rolling, with about a 2-week response and reapplication after "at least three months". — [speedrun FAQ](https://speedrun.a16z.com/faq), via [fit_and_pitch.md](fit_and_pitch.md); [Menlo](https://menlovc.com/anthology-fund/), via [fundraising_mechanics.md](fundraising_mechanics.md)
+- **Platform clock:** Claude Meetings is free until Feb 10, 2027. — [VentureBeat](https://venturebeat.com/technology/anthropic-brings-claude-into-google-meet-to-draft-documents-and-whiteboards-during-your-meetings)
+
+**How comparables got their first users** (mostly secondary or self-reported; treat the numbers as approximate)
+- **Granola:**
+  - "a year-long beta with 150 users"; "Manual onboarding only, to a small, carefully chosen group of target users"; "No public launch. No landing page. No documentation."
+  - "VCs became their early customers." It spread through Lightspeed, Lux, Benchmark, Sequoia, Accel, USV, Firstminute and Betaworks, then to founders and their teams.
+  - The team judged habit with a per-user dot-plot of meetings per day.
+  - After launching in spring 2024 it grew "10% every week since launch"; "70% weekly retention" is reported without a date.
+  - Source: [The Epicenter, May 4, 2026](https://www.epicenter.to/p/building-a-wrapper-that-lasts) (secondary, no primary cited)
+  - Another account: "starting with just three users and growing to about a hundred" over the year. — [Okara](https://okara.ai/blog/how-granola-grew) (search summary)
+- **Wispr Flow:**
+  - Pivoted from hardware to software in Aug 2024; Kothari dates product-market fit to Jan 2025.
+  - About 90% of growth was organic, from users posting on YouTube, Twitter and LinkedIn.
+  - "Both user growth and ARR growth this year have been growing about 50% month over month."
+  - About 20% freemium-to-paid conversion, with the paywall after 2,000 words a week and no card needed.
+  - Source: [Product Market Fit Show, Jul 28, 2025](https://www.pmf.show/blog/wispr-flow-tanay-kothari-product-market-fit) (summary of a CEO interview)
+  - The CEO reportedly "personally onboarded the first five hundred users" over Google Meet, and usage grew "from five users to hundreds to thousands within two months". — [Frontlines podcast](https://www.frontlines.io/podcasts/tanay-kothari/) (search summary; the page returned 429)
+- **HeyClicky:**
+  - Launch post Apr 7, 2026, built during YC Spring 2026. The launch clip did "around 3 million views", and posts across Instagram, X and LinkedIn passed 15M views.
+  - The code went to GitHub under MIT "the very next morning"; Product Hunt #6 Product of the Day.
+  - A later metrics video reported about 20,000 downloads, half a million messages, about 10,000 monthly users and WAU growing about 10% a week. The founder showed a "choppy" weekly chart, framed as "is my product trash?"
+  - The founder already ran a YouTube channel and had used livestream launches.
+  - Source: [Neat Prompts, Sep 12, 2026](https://www.neatprompts.com/p/heyclicky-15m-views-arguing-against-itself) (secondary)
+  - YC's page says it was "4-weeks old" and "gone super viral on Instagram". — [YC](https://www.ycombinator.com/companies/heyclicky)
+- **Cluely:**
+  - Launched Apr 20, 2025 with about 70,000 first-week signups. The launch film had about 10–13M views on X; churn was "probably very high".
+  - The $5.3M seed was announced Apr 21, 2025.
+  - Sources: [Wikipedia](https://en.wikipedia.org/wiki/Cluely) (search summary); [Postbeam](https://www.postbeam.ai/blog/how-cluely-grows) (search summary); [viral.app](https://viral.app/blog/insights/cluely-viral-strategy) (search summary)
+  - Views are not installs: the founder reportedly wrote that one UGC video got 49M views and fewer than 100 downloads (search summary of the same coverage; anecdotal).
+- **OpenWhispr:**
+  - Open source; its desktop app launched on Product Hunt in 2025; Show HN submissions in Mar and Sep 2026; about 5,500–9,600 GitHub stars in Aug–Oct 2026. — [cheaperthan directory](https://cheaperthan.vercel.app/en/projects/openwhispr-openwhispr/) (search summary)
+  - At speedrun: "10,00+ [sic] daily active users, growing 30% MoM, and $120K+ in ARR"; "Downloaded by 150k+ users". — [speedrun](https://speedrun.a16z.com/companies/openwhispr); [openwhispr.com](https://openwhispr.com/), via [competitors.md](competitors.md)
+
+**Benchmarks**
+- YC W26 averaged about 14% weekly growth. PG's guidance is 5–7% a week, with 10% exceptional. — via [fundraising_mechanics.md](fundraising_mechanics.md) Q2
+- a16z: top consumer apps' D30 is above 30%. — via [fundraising_mechanics.md](fundraising_mechanics.md) Q2
+- Freemium conversion: 3–5% good, 8–12% great. AI apps' trial-to-paid median is 8.5%. — via [fundraising_mechanics.md](fundraising_mechanics.md); [TechCrunch on RevenueCat](https://techcrunch.com/2026/03/10/ai-powered-apps-struggle-with-long-term-retention-new-report-shows) (search summary)
+- **Round norms:** a realistic first round is $500K–$1.5M on a post-money SAFE with an $8–15M cap. YC is $125K for 7% plus a $375K MFN SAFE; Betaworks invests up to $250K on an uncapped SAFE at a 25% discount plus 5% common. — [fundraising_mechanics.md](fundraising_mechanics.md) Q1; [other_programs.md](other_programs.md)
+- **Company steps** carry over: Delaware C-corp, IP assignment, 83(b), trademark check or rename, and the entity named in the Terms. — [fundable_strategy.md](fundable_strategy.md) Q5; [legal_and_diligence_risks.md](legal_and_diligence_risks.md) §3, §5
 
 ### Inferences
 
-**Proposed pitch (a proposal, not a description of today's company; every bracketed number must come from Cuey's own data; medium confidence):**
+**Proposed pitch** (a proposal, not a description of today's company; every bracketed number must come from Cuey's own data; medium confidence):
 
-> Over 100 million people now pay for ChatGPT, and Claude's paid base more than doubled this year. Then many of them pay again: $15 for Wispr to dictate, $14 for Granola to take notes, $20 for HeyClicky to ask about their screen. Those apps send the same words and screenshots to the same OpenAI and Anthropic models. Cuey is one Mac app that turns the AI you already pay for into an assistant across your whole computer. You can dictate into any app, ask about anything on screen, and get bot-free notes and live help in every Zoom, Meet or Teams call. Your audio is transcribed on your Mac, and the thinking is done by your own ChatGPT or Claude through their official sign-in. Because we run no inference, a free user costs us almost nothing. So we give the everyday layer away and charge $8 a month for Pro, less than any one app we replace. Your AI is called only when you ask, you see every call, and heavy users can plug in an API key and pay the AI company directly at its price, not through an app's markup. In [N] weeks, [X] people connected their AI, [Y]% use Cuey daily, and [Z]% of paying users cancelled at least one other AI subscription.
+> Over 100 million people now pay for ChatGPT, and Claude's paid base more than doubled this year. Then many of them pay again: $15 for Wispr to dictate, $14 for Granola to take notes, $20 for HeyClicky to ask about their screen. Those apps send the same words and screenshots to the same OpenAI and Anthropic models. Cuey is one Mac app that turns the AI you already pay for into an assistant across your whole computer. You can dictate into any app, ask about anything on screen, and get bot-free notes and live help in every Zoom, Meet or Teams call. Your audio is transcribed on your Mac, and the thinking is done by your own ChatGPT or Claude through their official sign-in. Because we run no inference, a free user costs us almost nothing. So we give the everyday layer away and charge $8 a month for Pro, less than any one app we replace. Your AI is called only when you ask, you see every call, and heavy users can plug in an API key and pay the AI company directly at its price, not through an app's markup. We started from zero on Dec 4. In [N] weeks, [X] people use Cuey every week, [Y]% of our first users still use it a month later, and [Z] told us which paid AI app they cancelled.
 
 Notes on the pitch:
-- Say "official sign-in" only for the providers that have approved Cuey. Until Anthropic approves, say "inside your Claude app" for Claude.
-- Lead the deck with the growth chart and the cancellation number, not the feature list (Q8).
+- Say "official sign-in" only for providers that have approved Cuey. Until Anthropic approves, say "inside your Claude app" for Claude.
+- With small numbers, lead with retention and the weekly-check quotes, not totals. HeyClicky's honest "choppy chart" video is the model.
 - Never say "undetectable" or "no one will know."
 
-**90-day plan (Dec 5, 2026 to ~Mar 4, 2027).** Targets are inferences calibrated to the anchors above (medium-low confidence on exact numbers).
+**What the comparables imply for a solo founder with no users** (medium confidence)
+- **The founder-led path is the one that repeats.** Granola and Wispr both got their first ~100–500 users by onboarding people one at a time. Those people were dense networks of meeting-heavy, AI-paying professionals (VCs and founders), and word of mouth carried it from there. One founder can run about 3–5 onboarding calls a day: about 20 users in two weeks, and about 100 in five weeks with referrals. Granola took a year to reach about 100–150, so 100 in five weeks is ambitious but feasible with a shorter onboarding. (Estimate, medium-low confidence.)
+- **The viral path produced 10K–70K signups in days, but only for founders who already had audiences.** HeyClicky's founder had a YouTube channel and launch livestreams; Cluely ran a deliberate content operation. Cluely's first-week signups also churned heavily. For a founder with no audience, a realistic launch week is **hundreds to low thousands of downloads**. (Low-medium confidence.)
+- **Open source buys attention, not users.** HeyClicky's MIT release and OpenWhispr's repos drew thousands of stars and contributors. Open-sourcing the on-device engine (R2) is a good Show HN hook for launch day, but it does not replace onboarding.
+- **YC rewards a small, honest, retained base over a spike.** HeyClicky got in at four weeks old, but with 3M views behind it. Without that, the best X27 evidence is several hundred weekly users, strong week-4 retention in the hand-onboarded cohort, steady weekly growth after launch, and written "what it replaced" answers.
 
-| Phase | Dates | Build and company | Users and distribution | Target metrics at end of phase | Investor and accelerator moves |
+**The weekly check: "What did you use it for, and what did it replace?"**
+- *What it is:*
+  - Every Friday, a two-question in-app card, or a short email for hand-onboarded users.
+  - (1) "What did you use Cuey for this week?" Options: dictation / screen-ask / meeting notes / live help / recap and to-dos / didn't use it, plus free text.
+  - (2) "What did it replace?" Options: nothing / Wispr / Granola / Otter / HeyClicky / Cluely / ChatGPT or Claude app / typing / notes by hand.
+  - Follow-up: "Did you cancel, downgrade or not renew a paid plan because of Cuey?"
+- *What it measures:*
+  - **Retention.** Answering counts as self-reported weekly use; check it against opt-in, content-free telemetry WAU.
+  - **The thesis.** Track cumulative cancelled, downgraded or not-renewed paid tools, and "$ saved" at list price (Q2).
+  - **Product focus.** Feature use per week shows which front door actually sticks.
+- *Guardrails:*
+  - Self-reports overstate, so report them separately from telemetry.
+  - Never collect payment details or screenshots of bills.
+  - Publish only aggregates, with consent.
+
+**Demo videos of moments that combine features** (15–45 seconds; screen recording with a face cam; the consent notice visible in frame):
+1. In a Zoom call, someone asks "what was Q3 churn?" Cuey notices the question; you hold the key and circle the dashboard, and your ChatGPT answers privately in the notch.
+2. After the call, the recap's to-do "email Sam the pricing" becomes an email you dictate into Gmail, using what was said in the meeting.
+3. Before a meeting, the calendar brief appears in the notch. You ask "what did we decide last time?"
+4. "I cancelled $41 a month of AI apps": Wispr + Granola + HeyClicky against ChatGPT + Cuey, side by side.
+5. A privacy moment: Wi-Fi off, and transcription and speaker labels still work.
+
+Post about three a week on X, LinkedIn and Instagram. Keep the format of whichever clip gets the best installs per view, not the most views.
+
+**90-day plan from zero users (Dec 4, 2026 to about Mar 4, 2027).** Targets are calibrated for a solo founder with no users and no audience. They are estimates, medium-low confidence on exact numbers.
+
+| Phase | Dates | Build and company | Users and distribution | Targets at end of phase | Applications and investors |
 |---|---|---|---|---|---|
-| **0. Approvals and foundations** | Days 1–14 (Dec 5–18) | **Day 1:** join OpenAI's Sign in with ChatGPT waitlist for a paid desktop app, and ask in writing whether a free local app or an open-source client qualifies now. **Day 1–3:** contact Anthropic sales for approval of in-app Claude login (the legal page invites it); build the Claude Desktop extension (MCP) path regardless. Test whether plan-usage requests accept screenshots. Build the in-app usage meter, the API-key mode and on-device dictation cleanup; publish a one-page "fair use of your AI plan" policy (Q1b). Remove the activation-key gate; opt-in, content-free metrics (connect rate, D1/D7/D30, features used, plan-limit errors). Consent defaults (Q7 table), voiceprints opt-in, encrypted local store. Entity, IP, 83(b), trademark knockout or rename (from [fundable_strategy.md](fundable_strategy.md)). Rewrite the homepage for non-developers. | 30 interviews with people who pay for ChatGPT or Claude **and** at least one add-on: what would they cancel, what would they pay? Collect a waitlist via a "how much do you spend on AI?" calculator | Metrics live; 30 interviews; waitlist ≥1,000 | Submit Betaworks Spring '27 early-consideration form with a demo video. Start conversations with consumer-growth cofounder candidates |
-| **1. Non-developer onboarding + private cohort** | Days 15–30 (Dec 19 – Jan 3) | One-screen onboarding: permissions one at a time; "Connect ChatGPT" (Path A if approved; otherwise Codex or API key for this cohort only, clearly labelled); "Use with Claude" extension; local fallback for dictation cleanup. Dictation first, meetings second, screen-ask third. Referral codes. Pricing page with Pro $8/mo, $79/yr; optional capped founding lifetime ($99–149, first 500) as a demand test. **R2 decision by day 20:** open-source the client if OpenAI's commercial approval looks slow | Private cohort of 300–500 from the waitlist (founders, investors, consultants, PMs on Macs). Record 10–20 short demo videos ("I cancelled $41/month of AI apps") | Activation (download → AI connected → first dictation or ask within 24h) ≥35%; D1 ≥40%; first D7 read ≥25%; WAU 200–400 | Build a ranked list of consumer pre-seed investors (YC Epstein network, Abstract, Susa, Founders Inc, Pioneer, Precursor, Hustle Fund); no outreach yet |
-| **2. Public launch** | Days 31–45 (Jan 4–18) | Fix the top two activation drop-offs. Public changelog and build-in-public posts (Kim's "momentum") | Product Hunt launch (first full week of January); X, Instagram and TikTok demo series; creator and founder testimonials; invite investor users personally (Granola/Wispr playbook) | 5,000–15,000 downloads; activation ≥40%; WAU 1,500–3,000; D7 ≥25%; ≥30% of new users from referral or organic social; K-factor ≥0.3 | **Betaworks Spring application** (window Dec–Jan; confirm the date). **Day-45 checkpoint** (kill criteria below). **Anthology application** (rolling, about 2-week answer) with the vendor-ecosystem framing: fair-use policy, usage-meter data, the Claude-inside-Claude path. Lead with "more valuable Claude plans", not "replace Wispr" |
-| **3. Paywall + X27** | Days 46–60 (Jan 19 – Feb 2) | Pro paywall live with a 7-day trial; annual push. Measure plan-limit errors per user. Meetings v2 (briefs, recaps the user's AI acts on) for Pro | Weekly video cadence; referral rewards; outreach for an OpenAI directory listing (if approved) | WAU 3,000–5,000; WoW growth ≥10% for 3+ weeks after the launch spike; D30 (December cohort) ≥20%; trial→paid ≥8%; ≥20% of payers report cancelling an add-on | **YC X27 application** (estimated early Feb; confirm), with 6–8 weeks of data and the cancellation metric. Optional: Conviction Embed if a cohort opens |
-| **4. Conversion proof + raise decision** | Days 61–90 (Feb 3 – ~Mar 4) | Iterate on pricing ($8 vs $10; annual vs monthly). Decide on Windows (use of funds) and Team (month 6+) | Publish a "$ saved by Cuey users" counter (with consent); second launch beat (Show HN for the on-device engine if R2) | WAU 5,000–10,000; ≥10% WoW sustained; D30 ≥20–25%; free→paid ≥3% of 30-day actives (stretch 5%); ≥25% of payers cancelled an add-on; <10% of actives hit plan limits per week; ≥15% connect 2+ AI sources or local | **Pre-seed:** $0.75–1.5M post-money SAFE, cap about $8–15M, with an accelerator carve-out. Lead candidates: Abstract, Susa, Founders Inc, Pioneer or Precursor, plus consumer operator angels. In parallel: any YC interview, and a **speedrun SR009** out-of-window application (summer start). **If ≥10K WAU at ≥10% WoW with D30 ≥25%:** skip accelerators and raise a seed (a16z consumer, Index, Kleiner, NFDG-type) |
+| **0. Today and week 1** | Dec 4–11 | **Today:** apply to Vercel X if it still accepts; confirm the cut-off and that the founder can be in SF Jan 19 – Mar 2. **Remove the activation-key gate** (public download). Opt-in, content-free telemetry: install → AI connected → first dictation, ask or meeting; daily and weekly actives; feature used; plan-limit errors. Consent defaults on (Q7). Usage meter. Join OpenAI's Sign in with ChatGPT waitlist; ask Anthropic for approval; start the Claude Desktop extension path. Start entity, IP and 83(b) work. | List 60–80 people from the founder's network who live in meetings and pay for ChatGPT or Claude (founders, PMs, consultants, VCs, recruiters). Book 20–30 minute onboarding calls: install together, connect their AI, use it once in a real meeting. | 10 users hand-onboarded | Vercel X (today). Betaworks early-consideration form with a 60-second demo |
+| **1. First 20** | Dec 12–18 | Fix what the calls reveal, daily (Granola's "sit next to the user"). Ship the weekly check. On-device dictation cleanup. | 20 hand-onboarded; ask each for 2–3 colleagues | ≥15 of 20 activated (AI connected and first real use); ≥10 of 20 active in week 2; ≥5 name a tool Cuey replaced | — |
+| **2. To about 100** | Dec 19 – Jan 8 | Onboarding that works without the founder; referral invite (a month of Pro for each activated friend); landing page with the "stop paying twice" calculator; record 10–15 demo clips. R2 decision by about Dec 24: open-source the on-device engine for launch? | Referrals from the first 20; about three clips a week; a launch waitlist. Holidays are quiet for meetings, so use them for content and onboarding sessions across time zones | About 100 installs; 60–80 activated; WAU 40–60; week-2 retention of the first 20 ≥50%; ≥15 weekly-check answers naming a replaced tool | Betaworks full Spring application when it opens (Dec–Jan), with whatever exists. Draft YC answers. **No angel or fund pitches** |
+| **3. Public launch** | First full working week of January (about Jan 11–15) | Launch build; public changelog | Show HN (the on-device engine, ideally open source); Product Hunt; an X thread with the best clip; the ~100 users asked to share | 500–2,000 downloads in launch week; self-serve activation ≥35%; WAU 150–300 by about Jan 22 | — |
+| **4. Retention data, then YC** | Jan 16 – about Feb 8 | Fix the two biggest activation drop-offs; meetings v2 (briefs, recaps the user's AI acts on). The paywall can wait | About three clips a week; a second beat in HeyClicky's honest-metrics style ("is my product any good? here are the numbers") | **At YC submission:** WAU 200–500; week-4 retention of the December hand-onboarded cohort ≥30%; launch-cohort week-1 retention ≥30%; weekly WAU growth ≥7–10% for 3 weeks after the spike; ≥30 users naming a replaced tool and ≥10 reporting a cancelled or downgraded paid plan | **YC X27** with whatever traction exists (confirm the deadline): the honest numbers, weekly-check quotes and a 60-second clip of a moment that combines features |
+| **5. Proof, or reapply** | About Feb 9 – Mar 4 | Pro paywall ($8 a month, $79 a year) with a 7-day trial; "fair use of your AI plan" page (Q1b). Windows and Team deferred | Referral programme; creators for the best-performing clip format | WAU 400–1,000; D30 of the January launch cohort ≥15–20%; free→paid ≥3% of 30-day actives after 3+ weeks of paywall; referral K ≥0.2 | **If YC rejects:** reapply to the next batch, answering "What changed?" with 6–12 weeks of new data. **Only now**, with 4+ weeks of retention data: Anthology (vendor-ecosystem framing, Q1b), speedrun SR009 out-of-window, then first-cheque funds and angels (Founders Inc, Pioneer, Precursor, Hustle Fund). A pre-seed ($0.5–1.5M) only if the retention bars are met |
 
-Plan notes:
-- **Time split until day 60** (high confidence): about 40% users, content and distribution; 40% onboarding and core product; 20% approvals, legal and fundraising. A solo founder cannot also build Windows or Team.
-- **Holiday timing** (medium confidence). Dec 20 – Jan 2 is quiet for meetings but good for consumer content and New Year subscription-cancelling. Use it for the private cohort and video production, and launch publicly in the first full January week.
+**Metric definitions and targets** (estimates calibrated to the evidence above; medium-low confidence)
+
+| Metric | Definition | ~Dec 18 (20 users) | ~Jan 8 (~100) | YC submission (~Feb 8) | ~Mar 4 |
+|---|---|---|---|---|---|
+| Installs | Downloads that launch the app | 20 | ~100 | 1,000–2,500 | 2,000–5,000 |
+| Activation | AI connected, plus a first dictation, ask or meeting within 24h | ≥75% (with the founder's help) | ≥60% | ≥35–40% (self-serve) | ≥40% |
+| Week-1 retention (D7) | Active in days 7–13 after install | ≥60% | ≥40% | ≥25–30% | ≥25% |
+| Week-4 retention (D30) | Active in week 4 | — | — | ≥30% of December cohort | ≥15–20% across cohorts |
+| WAU | Distinct users with ≥1 real use in 7 days (telemetry) | 15+ | 40–60 | 200–500 | 400–1,000 |
+| Weekly growth | WAU week over week | n/a | n/a | ≥7–10% for 3 weeks after the spike | ≥7% |
+| Referral | Activated invitees per activated user (K) | — | ≥0.3 | ≥0.2 | ≥0.2–0.3 |
+| Replaced / cancelled | Weekly check (self-reported) | ≥5 name a replaced tool | ≥15 | ≥30 replaced; ≥10 cancelled or downgraded a paid plan | ≥25% of payers cancelled an add-on |
+| Free→paid | Payers ÷ 30-day actives | — | — | optional | ≥3% |
+| Plan-limit hits | Share of ChatGPT Plus users hitting a limit weekly because of Cuey | track | track | <10% | <10% |
+
+These are an order of magnitude below the earlier plan (WAU 3,000–5,000 by YC), which wrongly assumed an existing beta base. For a team with no audience, the bar YC weighs is steady growth and retention (5–10% a week; D30 heading toward 30%), not totals.
+
+**Plan notes**
+- **Time split until launch** (high confidence): about 50% users (onboarding calls, the weekly check, clips); 40% product (onboarding, reliability, dictation cleanup); 10% approvals and applications. A solo founder cannot also build Windows or Team.
+- **Accelerator applications are fine; pitching investors is not, yet.** Vercel X, Betaworks and YC are designed for idea and pre-seed teams, and reapplying with progress is normal. Pitching angels or funds with no data wastes a first impression (founder's instruction, consistent with [fit_and_pitch.md](fit_and_pitch.md) Q4).
+- **Vercel X has a sequencing catch:** it excludes anyone who has "raised an institutional seed round". Close no institutional money before its decision, and if accepted, plan the January launch around the SF programme (Jan 19 – Mar 2).
 - **Keep the vendors on side** (medium-high confidence). Use documented paths only, keep written correspondence, and follow the branding rules: no "Claude Code" in names; "Powered by Claude" only as Anthropic permits.
 
 **Kill and pivot criteria** (medium confidence on thresholds; the point is to set them before seeing the data)
 
-*At day 45 (about Jan 18):*
-- **Connection blocked.** There is no approved or clearly compliant ChatGPT path that a non-developer completes in under 2 minutes, *and* OpenAI has not answered the waitlist request. Switch to R2 (open-source client on OpenAI's open-source track) if it qualifies; otherwise revert to R3 (developers first).
-- **Activation.** Fewer than 25% of downloads connect an AI and complete a first dictation or ask within 24 hours, after two onboarding iterations. The mass-market onboarding does not work.
-- **Early retention.** D7 below 15% in two consecutive weekly cohorts.
-- **Thesis test.** In 30 interviews with stacked-subscription users, fewer than 30% say they would cancel an add-on for Cuey. "Stop paying twice" is not a buying reason; reposition around privacy (on-device meetings) or drop the consumer lead.
+*Day 14 (about Dec 18):*
+- Fewer than 12 of 20 hand-onboarded users activate, or fewer than 8 still use it in week 2. The core loop does not work even with the founder's help. Narrow to the single most-used feature before going wider.
 
-*At day 90 (about Mar 4):*
-- **Retention.** D30 below 10–12% across two monthly cohorts. There is no daily habit.
-- **Growth.** WoW growth under 5% for four consecutive weeks after the launch spike, *and* under 20% of new users come from referral or organic social. No repeatable channel.
-- **Willingness to pay.** Free→paid below 1.5% of 30-day actives after four weeks of paywall, *or* fewer than 10% of payers report cancelling an add-on. The value proposition does not monetise.
-- **Allowance pain.** More than 25% of active ChatGPT Plus users hit plan limits weekly because of Cuey. The "free AI" story breaks; move heavy work on-device or reprice.
-- **Platform.** OpenAI ships system-wide dictation *and* bot-free meetings to Plus, and fewer than 15% of Cuey users connect more than one AI source. Neutrality no longer differentiates; pivot to the privacy niche or seek a team acquisition.
-- **Terms.** Any written objection from OpenAI, Anthropic or Google to Cuey's integration. Stop that path immediately; reassess.
+*Day 35 (about Jan 8, before launch):*
+- Fewer than 60 installs or WAU under 30, or fewer than 10 weekly-check answers name a replaced tool. Postpone the public launch by two weeks and reposition: privacy and on-device meetings, or developers first (R3).
+- **Connection blocked.** No approved or clearly compliant ChatGPT path that a non-developer can finish in under 2 minutes, and no answer from OpenAI. Use R2 (OpenAI's open-source track) if it qualifies; otherwise R3.
+
+*Day 60 (about Feb 2):*
+- Launch brought fewer than 300 downloads, or self-serve activation is under 25%, or launch-cohort week-1 retention is under 15%. Still apply to YC with honest numbers, but switch the strategy to R2 or R3.
+
+*Day 90 (about Mar 4):*
+- **Retention.** Week-4 retention under 10% across cohorts. There is no habit.
+- **Growth.** WAU under 150 and flat (under 5% weekly) for four weeks, with under 20% of new users from referral or organic posts. No repeatable channel.
+- **Thesis.** No user reports cancelling or downgrading a paid AI tool, or free→paid is under 1% after four weeks of paywall. "Stop paying twice" does not monetise.
+- **Allowance pain.** More than 25% of active ChatGPT Plus users hit plan limits weekly because of Cuey. Move heavy work on-device or reprice.
+- **Platform.** OpenAI ships system-wide dictation *and* bot-free meetings to Plus, and fewer than 15% of Cuey users connect more than one AI source. Pivot to the privacy niche or seek a team acquisition.
+- **Terms.** Any written objection from OpenAI, Anthropic or Google to Cuey's integration. Stop that path immediately and reassess.
 
 *If several criteria trip, the realistic options are:*
-1. R2, the open-source on-device engine (OpenWhispr and Meetily pattern);
-2. R3, developers first with the coding-agent integrations Cuey already has (see [fundable_strategy.md](fundable_strategy.md) R1);
-3. a team acquisition: Meta–Limitless, Meta–Conductor and Factory–HumanLayer show acquirers buy teams in this slice. The clean entity and IP from phase 0 make that possible.
+1. R2, the open-source on-device engine (the OpenWhispr and Meetily pattern);
+2. R3, developers first, with the coding-agent integrations Cuey already has (see [fundable_strategy.md](fundable_strategy.md) R1);
+3. a team acquisition. Meta–Limitless, Meta–Conductor and Factory–HumanLayer show acquirers buy teams in this slice, and the clean entity and IP from phase 0 make that possible.
 
 ### Gaps
-- All metric targets are extrapolations; no BYO-subscription consumer app has published pre-seed metrics.
-- The X27 deadline, Betaworks Spring '27 deadline and theme, SR009 window, and OpenAI waitlist timelines must be confirmed before acting.
-- Founder-only inputs that would reset the plan: current beta usage by feature, social reach, ability to produce video, runway, background and cofounder candidates.
+- All metric targets are estimates. No bring-your-own-subscription consumer app has published early metrics. The comparables' early numbers are mostly secondary or self-reported, and their exact dates differ across sources.
+- The Wispr "first 500 onboarded" claim comes only from a podcast-page search summary; the page itself returned 429. Granola's beta size is given as about 100 or 150 depending on the source.
+- Dates to confirm before acting: the Vercel X cut-off (the page and blog conflict), the X27 deadline, the next YC batch for reapplication, Betaworks Spring '27 dates and theme, and the SR009 window.
+- Founder-only inputs that would reset the plan: the size of the founder's network of meeting-heavy AI subscribers, social reach, ability to produce video, runway, ability to attend in SF (Vercel X, YC) or NYC (Betaworks), and cofounder candidates.
