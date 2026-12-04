@@ -20,7 +20,7 @@ Analysis date: 2026-12-04. **This note replaces [fundable_strategy.md](fundable_
 - The terms analysis is research, not legal advice. Items marked **[get a lawyer]** need counsel.
 - No contact details were collected. Investor names are public professional information.
 
-**Method.** I re-read the evidence base, then ran new searches and fetched primary pages for: OpenAI's Sign in with ChatGPT developer docs, help articles and partner directory; Anthropic's Claude Code legal page, Agent SDK overview and Agent SDK billing help article; Google's Antigravity terms coverage; Raycast's bring-your-own-subscription launch; HeyClicky's site, privacy policy and YC page; Wispr, Granola, Cluely, Otter, Superwhisper and Raycast pricing and AI providers; ChatGPT release notes; Claude Quick Entry; subscriber counts; Gallup and shadow-AI surveys; RevenueCat benchmarks; a16z consumer partners' writing; and Apple platform constraints. Scratch directories `/tmp/claude-0/s/115388395357/scratchpad/consumer/raw` and `/tmp/claude-0/s/115388395357/scratchpad/consumer/scripts` were created; all material came through the search and fetch tools, so no raw downloads or scripts were needed.
+**Method.** I re-read the evidence base, then ran new searches and fetched primary pages for: OpenAI's Sign in with ChatGPT developer docs, help articles and partner directory; Anthropic's Claude Code legal page, Agent SDK overview and Agent SDK billing help article; Google's Antigravity terms coverage; Raycast's bring-your-own-subscription launch; HeyClicky's site, privacy policy and YC page; Wispr, Granola, Cluely, Otter, Superwhisper and Raycast pricing and AI providers; ChatGPT release notes; Claude Quick Entry; subscriber counts; Gallup and shadow-AI surveys; RevenueCat benchmarks; a16z consumer partners' writing; and Apple platform constraints. After a founder message, I also verified Anthropic's Apr, May and Jun 2026 subscription changes, the GitHub Copilot SDK and Google subscription paths, Wispr's and HeyClicky's cloud data flows, and Anthropic's image-token costs (Q1b). Scratch directories `/tmp/claude-0/s/115388395357/scratchpad/consumer/raw` and `/tmp/claude-0/s/115388395357/scratchpad/consumer/scripts` were created; all material came through the search and fetch tools, so no raw downloads or scripts were needed.
 
 **Bottom line (inference, medium confidence).**
 1. **The consumer thesis became technically fundable in the last 70 days, but only on OpenAI.** On Sep 29, 2026 OpenAI turned "Sign in with ChatGPT" into an official way for Go, Plus and Pro subscribers to spend their plan inside third-party apps. Paid or hosted apps must join a waitlist. Anthropic still forbids third-party apps from offering Claude login "unless previously approved". Its 2026 record is a cutoff of OpenClaw-style tools on Apr 4, a metered "Agent SDK credit" announced May 13, and that credit paused on Jun 15 before it took effect (Q1b). Google permits driving its unmodified harness but not reusing its tokens, and has no sanctioned subscription path for third-party apps. Cuey's current integrations (Claude Code, Codex, Cursor and others) are developer tools that a non-developer does not have installed, so **today's architecture contradicts the mass-market pitch.** The first job is to get onto OpenAI's official path and find a compliant Claude path.
@@ -152,7 +152,7 @@ Analysis date: 2026-12-04. **This note replaces [fundable_strategy.md](fundable_
 | D. Run the unmodified Claude Code binary under the user's login | What Cuey does today | Allowed on the legal page; "unless previously approved" on the Agent SDK page; "ordinary, individual usage" applies | Poor: a CLI install and terminal sign-in | **High**: enforcement "without prior notice" | Developers only |
 | E. Anthropic approval for in-app Claude login | Raycast-style | Only with approval | Best | Depends on the deal | **Ask early** |
 | F. Antigravity harness (Gemini) | Run the unmodified harness headless | Allowed (Nov 30, 2026 terms) | Poor: install needed | Medium | Later |
-| G. User's own API key (OpenAI, Anthropic, Google, OpenRouter) | BYOK | Yes | Poor for non-developers; extra cost | Low | Power users |
+| G. User's own API key (OpenAI, Anthropic, Google, OpenRouter) | BYOK | Yes | Poor for non-developers; extra cost, except that Claude Max, Ultra and Team now include monthly API credits (Oct 7, 2026; Q1b) | Low | Power users, companies, heavy use ("pay the AI company directly") |
 | H. Local model (Apple on-device, Ollama) | On-device inference | Yes | Good (Apple: nothing to install) | None; quality and 4K context limits | Dictation cleanup, short asks, offline privacy mode |
 | **Never** | Extracting tokens, spoofing a harness, reverse-engineered "login with ChatGPT", pooling accounts | Prohibited by all three vendors | — | Account bans for users; existential for Cuey | — |
 
@@ -169,6 +169,154 @@ Analysis date: 2026-12-04. **This note replaces [fundable_strategy.md](fundable_
 - Whether plan-usage requests accept image (screenshot) input, the exact Plus five-hour mechanics, and per-plan request limits come only from a secondary source or are undocumented.
 - Whether the Claude desktop app's "Code" tab installs a `claude` binary that a third-party app may drive is unknown.
 - I did not read Google's Antigravity terms text directly (secondary relay only) or Microsoft Copilot's consumer terms.
+
+---
+
+## Q1b. The founder's answer to platform risk ("done right, Cuey is good for OpenAI, Anthropic and Google"): what is confirmed, what other vendors offer, and whether Cuey really uses less AI per user
+
+The founder's model, summarised from the coordinator's message (the founder's view, not verified fact):
+- **How money flows today.** Wispr Flow, HeyClicky and Granola pay the AI company per request at API prices, plus cloud speech, and bury that cost and their margin in their own subscription.
+- **How it flows with Cuey.** The user pays the AI company through the plan they already have. Cuey's own cost per user is near zero, because speech runs on the Mac and "soon typing" will too.
+- **Why vendors gain:**
+  - plans become worth more, which means more subscribers, upgrades and less churn;
+  - users run more of the vendors' own agents (Claude Code, Codex);
+  - usage stays metered.
+- **The vendors' worry.** A flat $20 plan driven nonstop by another app can cost more than it earns.
+- **Founder's history claim.** Anthropic cut off tools like OpenClaw in April 2026, saying subscriptions "weren't built for" that use, then reopened access in May 2026 with a separate metered Agent SDK credit.
+- **Founder's policy:**
+  - call AI only when the user asks;
+  - show users their usage;
+  - respect each vendor's limits;
+  - offer an API-key option for heavy users and companies;
+  - support several vendors (Claude, ChatGPT, Copilot) so that one rule change cannot kill Cuey.
+
+### Takeaway
+1. **The Anthropic history is half right.**
+   - *Confirmed:* the Apr 4, 2026 cutoff, and the "weren't built for" quote from Boris Cherny, Anthropic's head of Claude Code, on X.
+   - *Confirmed:* the May 13, 2026 announcement of a metered monthly "Agent SDK credit" for programmatic and third-party use, billed at API rates.
+   - *Contradicted as current policy:* Anthropic **paused** that credit on Jun 15, 2026, before it took effect. Its help center says the Agent SDK, `claude -p` and "third-party app usage still draw from your subscription limits." The bar on third-party apps offering Claude login "unless previously approved" still stands.
+   - *New and useful:* since Oct 7, 2026, Max, Ultra and Team plans include monthly **API credits** usable with an API key. That is a vendor-endorsed "pay the AI company directly" route.
+2. **Other vendors.**
+   - *OpenAI* has the most complete metered, approved path: Sign in with ChatGPT plan usage, with per-app caps and paid credits off by default (Q1).
+   - *GitHub Copilot* has a documented SDK in public preview where "each prompt counts toward your premium request quota". It does not say whether a distributed consumer app may spend end users' quotas, and Copilot is a developer subscription.
+   - *Google* has no sanctioned path for a third-party app to use a Google AI Pro or Ultra subscription; it points developers to API keys.
+3. **Per-user usage.**
+   - *Wispr:* "processes dictated audio in the cloud" for transcription, and the founder's claim holds.
+   - *HeyClicky:* the claim is only partly supported. HeyClicky sends screenshots "when you ask for help" and only looks at the screen "when you ask it to". That is also on-demand; the policy does not say "every turn".
+   - *Token cost:* a screenshot costs Claude 1,296–4,784 input tokens, so screen-asks are the expensive call wherever they run. Cuey's real saving is on-device speech (meetings and dictation), not on-demand calling as such.
+
+### Cited Findings
+
+**Anthropic, verified against press and Anthropic's own help center**
+- **Apr 4, 2026 cutoff: confirmed.**
+  - InfoWorld (Apr 6, 2026): the change "took effect April 4". Third-party harnesses like OpenClaw draw from "extra usage instead of from your subscription".
+  - Subscribers received a one-time credit equal to their monthly price, redeemable by Apr 17, plus pre-purchase extra-usage bundles at up to 30% off.
+  - Boris Cherny on X: "our subscriptions weren't built for the usage patterns of these third-party tools".
+  - Sources: [InfoWorld](https://www.infoworld.com/article/4154435/anthropic-cuts-openclaw-access-from-claude-subscriptions-offers-credits-to-ease-transition.html); [The Next Web](https://thenextweb.com/news/anthropic-openclaw-claude-subscription-ban-cost) (search summary)
+  - Cherny's announcement: "Starting tomorrow at 12pm PT, Claude subscriptions will no longer cover usage on third-party tools like OpenClaw." — [AIToolsReview](https://aitoolsreview.co.uk/insights/anthropic-blocks-openclaw-policy-shift) (secondary, Apr 11, 2026, updated Nov 2026)
+  - **The quote is confirmed** (wording: "our/Anthropic's subscriptions weren't built for the usage patterns of these third-party tools").
+- **May 13, 2026 metered credit: confirmed as announced.** VentureBeat (May 13, 2026), citing Anthropic's @ClaudeDevs account on X:
+  - Monthly "Agent SDK" credits on top of subscriptions: Pro $20; Max 5x $100; Max 20x $200; Team Premium $100/seat; Enterprise Premium $200/seat.
+  - The credits cover the Agent SDK, `claude -p`, GitHub Actions and third-party tools like OpenClaw. Interactive use stays on normal subscription limits.
+  - Credits are "billed at API rates" and do not roll over. When they run out, programmatic use stops unless extra usage, at pay-as-you-go API rates, is enabled.
+  - Lydia Hallie (Anthropic): "you don't pay extra. It's the same subscription, same price per month."
+  - Cherny called third-party services "really hard for us to do sustainably."
+  - "By June 15, the 'agentic' era for Claude subscribers will be a metered one."
+  - Source: [VentureBeat](https://venturebeat.com/technology/anthropic-reinstates-openclaw-and-third-party-agent-usage-on-claude-subscriptions-with-a-catch)
+- **Jun 15, 2026: the credit was paused, which contradicts the founder's account as current policy.**
+  - Anthropic's help center: "We've paused the previously-announced changes to Claude Agent SDK usage. For now, nothing has changed: Claude Agent SDK, `claude -p`, and third-party app usage still draw from your subscription limits."
+  - Oct 7, 2026: "Claude Max, Ultra, and Team plans now include monthly API credits." They cover "the Claude API, Claude Managed Agents, and the Claude Agent SDK and `claude -p` when you run them with an API key from your linked Claude Console organization."
+  - Signed-in use "still draw[s] from your subscription limits". The page gives no credit amounts.
+  - Source: [Claude Help: Agent SDK with your Claude plan](https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan)
+  - Press reports of the pause: Anthropic is working to align the plan with usage patterns and gave no timeline; DevOps.com advises treating it as "delayed, not dead". — [The Decoder](https://the-decoder.com/anthropic-backs-off-unpopular-billing-overhaul-as-price-war-with-openai-looms/) (search summary); [DevOps.com](https://devops.com/anthropic-hits-pause-on-claude-agent-sdk-billing-change-for-now/) (search summary)
+- **The login restriction is unchanged.** "Unless previously approved, Anthropic does not allow third party developers to offer claude.ai login or rate limits for their products." — [Agent SDK overview](https://code.claude.com/docs/en/agent-sdk/overview.md); see also the [legal page](https://code.claude.com/docs/en/legal-and-compliance) quoted in Q1.
+
+**Other vendors' metered or approved paths**
+- **OpenAI:**
+  - Plan usage in third-party apps comes from "the included ChatGPT Work and Codex allowance".
+  - Users set a per-app cap, and "An app limit is a cap - not a separate pool of usage".
+  - Credits beyond the plan are "off by default".
+  - Paid apps join a waitlist.
+  - Sources: [OpenAI Help](https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites); [OpenAI cookbook](https://developers.openai.com/cookbook/articles/sign-in-with-chatgpt)
+- **GitHub Copilot:**
+  - The Copilot SDK entered public preview on Apr 2, 2026. It "is available to all Copilot and non-Copilot subscribers", including Copilot Free for personal use and BYOK.
+  - "Each prompt counts toward your premium request quota for Copilot subscribers."
+  - The changelog does not address third-party apps spending end users' subscriptions.
+  - Source: [GitHub changelog](https://blog.github.com/changelog/2026-04-02-copilot-sdk-in-public-preview/)
+  - After premium requests run out, users fall back to a base model for the month, and unused requests do not carry over. — [GitHub Docs: premium requests](https://docs.github.com/en/billing/concepts/product-billing/github-copilot-premium-requests) (search summary)
+- **Google:**
+  - Developer-forum threads ask for, and do not find, an "official way for a third-party desktop app to use a user's Google AI Pro/Ultra subscription". Gemini API calls are billed through a Cloud project.
+  - Google's Gemini CLI FAQ (as relayed) calls piggybacking on its OAuth login a terms violation and points to Vertex AI or AI Studio API keys.
+  - Sources: [Google AI Developers Forum](https://discuss.ai.google.dev/t/question-official-way-for-a-third-party-desktop-app-to-use-a-users-google-ai-pro-ultra-subscription-with-gemini/199349) (search summary); [Google AI Developers Forum](https://discuss.ai.google.dev/t/gemini-subscription-access-for-third-party-apps-is-a-sanctioned-program-planned/175577) (search summary); [bringyoursubs](https://bringyoursubs.com/guides/can-i-use-my-gemini-subscription-in-other-apps) (secondary)
+  - The Antigravity harness exception is in Q1.
+
+**Per-user AI usage: what competitors send to the cloud**
+- **Wispr Flow:**
+  - "Wispr Flow processes dictated audio in the cloud to turn speech into text"; "Wispr Flow is a cloud service, not an on-premise deployment".
+  - No offline mode is described.
+  - With data sharing off, it keeps "only metadata, such as timing, word counts and the app or website used".
+  - Source: [Wispr security FAQ](https://docs.wisprflow.ai/articles/3467817258-security-and-compliance-faq)
+  - Privacy Mode is zero *retention*, not local processing: "your voice audio is processed for transcription and immediately discarded." — [Wispr docs](https://docs.wisprflow.ai/articles/6274675613-privacy-mode-data-retention) (search summary)
+- **HeyClicky** (privacy policy, Nov 10, 2026):
+  - Users share "screenshots and the content on your screen when you ask for help, along with what you type or dictate".
+  - "heyclicky only looks at your screen when you ask it to"; screenshots are not stored on its servers, but "Our AI providers may keep them briefly".
+  - Dictation uses "Cerebras, Groq and Deepgram", all cloud providers.
+  - "Some requests go directly from the app to our AI providers, using short-lived access that we issue."
+  - Locally, it runs "a few lightweight checks, like noticing when you're on a call".
+  - The policy does **not** say whether a screenshot goes with every turn.
+  - Source: [HeyClicky Privacy](https://heyclicky.com/privacy)
+- **Token cost of a screenshot (Anthropic docs):**
+  - "An image… costs ⌈width / 28⌉ × ⌈height / 28⌉ visual tokens."
+  - A 1920×1080 screenshot is 1,560 tokens on standard-tier models and 2,691 on Claude 4.7+ high-resolution models; a 4K screen is up to 4,784; a 1000×1000 image is 1,296.
+  - "High-resolution images can use up to roughly three times more visual tokens."
+  - Source: [Claude docs: Vision](https://platform.claude.com/docs/en/build-with-claude/vision)
+- **Cuey's own design:** it transcribes on the Mac and its audio and transcripts "don't go to Cuey's server or to a cloud AI" (founder description). Its privacy policy documents on-device transcription. — [Cuey Privacy](https://www.heycuey.com/privacy), via [legal_and_diligence_risks.md](legal_and_diligence_risks.md)
+
+### Inferences
+**Claim-by-claim verdict** (medium-high confidence unless noted):
+
+| Founder claim | Verdict | Evidence | How to say it to investors |
+|---|---|---|---|
+| Anthropic cut off OpenClaw-style tools in April 2026, saying subscriptions "weren't built for" that use | **Confirmed** | InfoWorld; Cherny on X | Accurate as stated |
+| Anthropic reopened access in May 2026 with a separate metered Agent SDK credit | **Partly confirmed, now outdated.** Announced May 13 at API rates for Jun 15, then **paused** on Jun 15. Third-party app usage currently draws on subscription limits; the "unless previously approved" login bar remains | VentureBeat; Claude help center | "Anthropic has said subscriptions weren't built for third-party tools, tried a metered credit, and paused it. The rules are still moving, so we built for metered and approved paths from day one." |
+| Competitors pay API prices plus cloud speech and bury it in their subscription | **Supported** for Wispr, Granola and HeyClicky (cloud AI and speech vendors named; Q2). Their actual per-request prices and any negotiated discounts are unknown | Q2 provider table; Wispr and HeyClicky docs | Fine, without asserting specific margins |
+| Cuey's per-user cost is near zero | **Plausible.** Transcription is on-device; Cuey pays only for activation and relay servers (Q6). Unverified until the founder shows real cost data | Cuey Privacy | Show actual monthly server cost per active user in the data room |
+| HeyClicky sends a screenshot per turn | **Not confirmed.** Policy says screenshots are sent "when you ask for help", which is also on-demand | HeyClicky Privacy | Drop "per turn". Say "screen-asks send a screenshot to a cloud model, wherever they run; Cuey does the same, but through your plan" |
+| Wispr sends every dictation to the cloud | **Confirmed** for audio transcription | Wispr security FAQ | Accurate. Cuey's contrast holds *only* if its own dictation cleanup is local or very light; otherwise each dictation becomes a plan request |
+| Cuey is "friendlier" to vendors' plans | **Directionally right for speech, weak for screen-asks.** Meetings and dictation transcription never touch the plan. A recap of a one-hour meeting is one text request. Screen-asks cost the same tokens in Cuey as in HeyClicky | Anthropic vision docs; architecture | "The heavy, continuous work (listening, transcribing, speaker labels) runs on your Mac. Your AI is only called when you ask, and we show you every call." |
+| Cuey is good for the vendors (more valuable plans, upgrades, metered usage) | **Plausible for OpenAI, which built a program for exactly this. Unproven for Anthropic and Google**, whose public actions point the other way for consumer plans. Low-medium confidence | SIWC docs; Anthropic and Google restrictions | Frame as a hypothesis backed by usage data: "x% of our users upgraded their ChatGPT plan"; "median Cuey usage is y% of a Plus allowance" |
+
+- **Rough per-user usage arithmetic** (low-medium confidence; illustrative assumptions, not measured).
+  - *Assumptions:* a typical Cuey user makes 10 screen-asks a day with one screenshot each (about 1,500–2,700 input tokens each), 5 meeting recaps a week (about 9,000 words, roughly 12,000 tokens for an hour), and 50 dictations a day at about 40 words each.
+  - *If dictation cleanup is local:* daily plan usage is about 25–35K input tokens, mostly screenshots, spread over about 10–12 requests.
+  - *If each dictation is cleaned up by the user's plan:* request count rises about fivefold to around 60 a day, which is what would trip a Plus five-hour window.
+  - **Design consequence** (high confidence): do dictation cleanup on-device (Apple's on-device model or a local model) and keep cloud calls to explicit asks and recaps. The founder's "soon typing locally too" is therefore not a nice-to-have; it is what makes the vendor-friendly claim true.
+  - These numbers rest on assumed speaking rates and usage; replace them with telemetry before quoting them.
+- **The best "pay the AI company directly" phrasing is now concrete** (medium-high confidence). Offer an API-key mode with this copy: *"Heavy user or company? Connect an API key and pay OpenAI or Anthropic directly at their price, not through an app's markup."* For Claude Max, Ultra and Team subscribers, add: *"Your plan's included monthly API credits are used first."* This is accurate under Anthropic's Oct 7, 2026 help-center note. Cuey never handles or resells usage, so it is consistent with "may not pay for, resell, or intermediate Claude usage" on the legal page.
+- **Multi-vendor is real insurance, but uneven** (medium confidence):
+  - OpenAI is the only lab with a consumer plan-usage program.
+  - Copilot's SDK is metered per premium request but aimed at developers, and is silent on distributed apps.
+  - Google has no subscription path, so Gemini users need API keys.
+  - In practice, "several vendors" means ChatGPT (plan) + Claude (in-Claude extension, approval request, or API key with included credits) + any lab via API key + local models.
+  - Say this accurately rather than "works with your Gemini/Copilot subscription".
+- **How the founder's policy maps onto vendor rules** (medium-high confidence). Each element answers a documented vendor concern:
+
+| Founder policy | Vendor concern it answers |
+|---|---|
+| "AI only on demand" | Anthropic: limits "assume ordinary, individual usage" |
+| "Show users their usage" | OpenAI's per-app caps; 429 limit errors |
+| "Respect limits" | OpenAI's "app limit is a cap" |
+| "API key for heavy use" | Anthropic's metered direction and the Oct 7 API credits |
+
+  Publish these as a one-page "Fair use of your AI plan" policy. It is cheap, and it is exactly the artefact a vendor partnership team or Anthology partner would want to see.
+
+### Gaps
+- No Anthropic primary source (help center or blog) for the May 13 announcement itself was retrieved. It is confirmed through VentureBeat's report of Anthropic's X posts, and the Jun 15 help-center update refers back to it.
+- It is unclear whether the Apr 4 OpenClaw cutoff was effectively reversed by the Jun 15 note that "third-party app usage still draw[s] from your subscription limits", or whether that phrase covers only apps running Anthropic's own binary or SDK. Ask Anthropic.
+- The amounts of the Oct 7 monthly API credits by plan were not found.
+- No public data on HeyClicky's or Wispr's per-user inference cost, or whether HeyClicky attaches a screenshot to follow-up turns.
+- GitHub's terms for third-party consumer apps using end users' Copilot quotas were not found. Microsoft 365 Copilot (consumer) has no comparable SDK path in what I read.
+- No public statement from any lab that bring-your-own-subscription apps increase subscriptions or reduce churn. The "good for vendors" claim is the founder's hypothesis, testable only with Cuey's own data (e.g., plan upgrades among users).
 
 ---
 
@@ -606,7 +754,7 @@ They say they look for **momentum** (launch velocity, visible traction, credible
 | Abstract, Susa | High: consumer desktop overlay seed (Cluely) | Will compare to Cluely's virality; expect a growth-curve ask |
 | a16z consumer / speedrun | High thesis fit (Kim: momentum) | Cluely conflict for Kim; speedrun wants traction; SR009 is summer 2027 |
 | Betaworks Camp | High: interfaces/voice theses; Granola and Yaven history | Theme TBA; NYC in-person; Granola conflict is minor |
-| Menlo Anthology | Medium: "consumer AI" focus plus an Anthropic relationship that could help with Claude approval | **Menlo led Wispr twice.** A "replace Wispr" pitch may be awkward; position as "the layer for your Claude subscription" |
+| Menlo Anthology | Medium: "consumer AI" focus plus an Anthropic relationship. The vendor-ecosystem pitch fits: Cuey makes Claude plans worth more, keeps heavy use on metered or API-credit paths, and publishes a fair-use policy (Q1b) | **Menlo led Wispr twice.** A "replace Wispr" pitch may be awkward; position as "the layer for your Claude subscription". An Anthology cheque is *not* terms approval; still request approval from Anthropic directly |
 | Conviction Embed | Medium | Cohort timing unclear |
 | Precursor, Hustle Fund | Medium: fast, small, early | Generalists; less signal value |
 
@@ -638,7 +786,7 @@ They say they look for **momentum** (launch velocity, visible traction, credible
 | Objection | Evidence-based answer | What must be true by day 60–90 |
 |---|---|---|
 | "What do you charge for?" | "Your ChatGPT pays for the thinking; Cuey Pro pays for everything around it: on-device meeting memory, dictation in every app, screen-ask, briefs and recaps. It costs $8, less than any single app it replaces. Raycast made the same split in Sept." | ≥3% free→paid, or ≥8% trial→paid; [x]% of payers cancelled an add-on |
-| "Will the labs allow it at scale?" | "OpenAI built a program for exactly this (Sept 29), with per-app caps users control; we're [approved / on the waitlist]. Our heavy lifting (audio, speakers, dictation) runs on the Mac, so we use little of the user's allowance. For Claude we run inside the Claude app as an extension, and we've asked Anthropic for direct approval. We never touch credentials." | SIWC approval or a written answer; <10% of active users hitting plan limits; a Claude path non-developers complete |
+| "Will the labs allow it at scale?" | "Done right, we're good for them. Today Wispr and HeyClicky pay API prices for cloud speech and models and mark them up inside their own subscription. With Cuey the user's money goes to OpenAI or Anthropic through the plan they already pay for. The constant work (listening, transcribing, speaker labels) runs on the Mac, so the plan is only called when you ask, and we show every call. OpenAI built a program for exactly this (Sept 29), with per-app caps users control; we're [approved / on the waitlist]. Anthropic said in April that subscriptions 'weren't built for' third-party tools and tried, then paused, a metered credit, so we built for metered paths: Claude inside the Claude app, an approval request, and an API-key mode where heavy users pay the AI company directly at their price, not through an app's markup (Max, Ultra and Team plans now include monthly API credits). We support several vendors, so one rule change can't kill us. We never touch credentials." | SIWC approval or a written answer; <10% of active users hitting plan limits; median Cuey usage as a share of a Plus allowance measured; a Claude path non-developers complete; a published fair-use policy |
 | "Won't ChatGPT/Claude build it?" | "They're building their version for their own app and top tiers: Meetings is Pro/Business only; dictation types into ChatGPT, not your email; Claude Meetings is a bot in Meet for Teams. Neither will ever work with the other's subscription or keep audio on-device. Our users [x]% use Cuey daily in apps the labs don't reach, and [y]% connect more than one AI." | D30 ≥20–25%; ≥60% of weekly actives dictate into non-AI apps; a measured multi-AI share |
 
 - **Candour** (high confidence). Answer 3 is the weakest. If OpenAI brings Meetings and system-wide dictation to Plus, Cuey's differentiation narrows to privacy and multi-vendor support. That is why the plan includes a platform kill criterion.
@@ -657,6 +805,13 @@ They say they look for **momentum** (launch velocity, visible traction, credible
 - **Front doors:** dictation into any app (daily habit, activation); meetings as the paid reason (weekly, differentiated); screen-ask as the viral demo.
 - **Price:** Free + Pro at $8–10 a month or $79–99 a year.
 - **Distribution:** short "I cancelled $X of AI apps" demos, word of mouth among founders and investors, a Product Hunt launch and, if approved, OpenAI's partner directory.
+- **Vendor-friendly usage policy (the founder's, adopted):**
+  - AI is called only on explicit asks and recaps.
+  - Dictation cleanup runs on-device.
+  - An in-app usage meter, with OpenAI's per-app cap respected.
+  - An API-key mode for heavy users and companies ("pay the AI company directly at their price").
+  - Several vendors supported.
+  - A public "fair use of your AI plan" page (Q1b).
 
 **Hedges:**
 - **R2:** open-source the client to qualify for OpenAI's open-source track and win on verifiable privacy.
@@ -721,6 +876,7 @@ They say they look for **momentum** (launch velocity, visible traction, credible
 2. It is the only segment where "stop paying twice" is concrete, because these people pay for add-ons today.
 3. Meetings give weekly recurrence for retention, and dictation gives daily recurrence for D1/D7.
 4. It keeps Cuey's real technical edge (on-device capture and speaker labels) at the centre, where HeyClicky does not go.
+5. It turns platform risk into a pitch. Light, on-demand use of the user's plan, a usage meter and an API-key mode for heavy users answer the labs' stated concern that subscriptions "weren't built for" third-party usage patterns (Q1b). That gives investors, and Anthology in particular, a vendor-ecosystem story rather than a grey-zone one.
 
 **Paths to avoid, and why** (medium-high confidence):
 - **Marketing "undetectable"** or leaning on "hidden on screen share". It is Cluely's reputational trap, and it may not work on macOS 15.4+.
@@ -775,7 +931,7 @@ Kill or pivot checkpoints fall at day 45 and day 90.
 
 **Proposed pitch (a proposal, not a description of today's company; every bracketed number must come from Cuey's own data; medium confidence):**
 
-> Over 100 million people now pay for ChatGPT, and Claude's paid base more than doubled this year. Then many of them pay again: $15 for Wispr to dictate, $14 for Granola to take notes, $20 for HeyClicky to ask about their screen. Those apps send the same words and screenshots to the same OpenAI and Anthropic models. Cuey is one Mac app that turns the AI you already pay for into an assistant across your whole computer. You can dictate into any app, ask about anything on screen, and get bot-free notes and live help in every Zoom, Meet or Teams call. Your audio is transcribed on your Mac, and the thinking is done by your own ChatGPT or Claude through their official sign-in. Because we run no inference, a free user costs us almost nothing. So we give the everyday layer away and charge $8 a month for Pro, less than any one app we replace. In [N] weeks, [X] people connected their AI, [Y]% use Cuey daily, and [Z]% of paying users cancelled at least one other AI subscription.
+> Over 100 million people now pay for ChatGPT, and Claude's paid base more than doubled this year. Then many of them pay again: $15 for Wispr to dictate, $14 for Granola to take notes, $20 for HeyClicky to ask about their screen. Those apps send the same words and screenshots to the same OpenAI and Anthropic models. Cuey is one Mac app that turns the AI you already pay for into an assistant across your whole computer. You can dictate into any app, ask about anything on screen, and get bot-free notes and live help in every Zoom, Meet or Teams call. Your audio is transcribed on your Mac, and the thinking is done by your own ChatGPT or Claude through their official sign-in. Because we run no inference, a free user costs us almost nothing. So we give the everyday layer away and charge $8 a month for Pro, less than any one app we replace. Your AI is called only when you ask, you see every call, and heavy users can plug in an API key and pay the AI company directly at its price, not through an app's markup. In [N] weeks, [X] people connected their AI, [Y]% use Cuey daily, and [Z]% of paying users cancelled at least one other AI subscription.
 
 Notes on the pitch:
 - Say "official sign-in" only for the providers that have approved Cuey. Until Anthropic approves, say "inside your Claude app" for Claude.
@@ -786,9 +942,9 @@ Notes on the pitch:
 
 | Phase | Dates | Build and company | Users and distribution | Target metrics at end of phase | Investor and accelerator moves |
 |---|---|---|---|---|---|
-| **0. Approvals and foundations** | Days 1–14 (Dec 5–18) | **Day 1:** join OpenAI's Sign in with ChatGPT waitlist for a paid desktop app, and ask in writing whether a free local app or an open-source client qualifies now. **Day 1–3:** contact Anthropic sales for approval of in-app Claude login (the legal page invites it); build the Claude Desktop extension (MCP) path regardless. Test whether plan-usage requests accept screenshots. Remove the activation-key gate; opt-in, content-free metrics (connect rate, D1/D7/D30, features used, plan-limit errors). Consent defaults (Q7 table), voiceprints opt-in, encrypted local store. Entity, IP, 83(b), trademark knockout or rename (from [fundable_strategy.md](fundable_strategy.md)). Rewrite the homepage for non-developers. | 30 interviews with people who pay for ChatGPT or Claude **and** at least one add-on: what would they cancel, what would they pay? Collect a waitlist via a "how much do you spend on AI?" calculator | Metrics live; 30 interviews; waitlist ≥1,000 | Submit Betaworks Spring '27 early-consideration form with a demo video. Start conversations with consumer-growth cofounder candidates |
+| **0. Approvals and foundations** | Days 1–14 (Dec 5–18) | **Day 1:** join OpenAI's Sign in with ChatGPT waitlist for a paid desktop app, and ask in writing whether a free local app or an open-source client qualifies now. **Day 1–3:** contact Anthropic sales for approval of in-app Claude login (the legal page invites it); build the Claude Desktop extension (MCP) path regardless. Test whether plan-usage requests accept screenshots. Build the in-app usage meter, the API-key mode and on-device dictation cleanup; publish a one-page "fair use of your AI plan" policy (Q1b). Remove the activation-key gate; opt-in, content-free metrics (connect rate, D1/D7/D30, features used, plan-limit errors). Consent defaults (Q7 table), voiceprints opt-in, encrypted local store. Entity, IP, 83(b), trademark knockout or rename (from [fundable_strategy.md](fundable_strategy.md)). Rewrite the homepage for non-developers. | 30 interviews with people who pay for ChatGPT or Claude **and** at least one add-on: what would they cancel, what would they pay? Collect a waitlist via a "how much do you spend on AI?" calculator | Metrics live; 30 interviews; waitlist ≥1,000 | Submit Betaworks Spring '27 early-consideration form with a demo video. Start conversations with consumer-growth cofounder candidates |
 | **1. Non-developer onboarding + private cohort** | Days 15–30 (Dec 19 – Jan 3) | One-screen onboarding: permissions one at a time; "Connect ChatGPT" (Path A if approved; otherwise Codex or API key for this cohort only, clearly labelled); "Use with Claude" extension; local fallback for dictation cleanup. Dictation first, meetings second, screen-ask third. Referral codes. Pricing page with Pro $8/mo, $79/yr; optional capped founding lifetime ($99–149, first 500) as a demand test. **R2 decision by day 20:** open-source the client if OpenAI's commercial approval looks slow | Private cohort of 300–500 from the waitlist (founders, investors, consultants, PMs on Macs). Record 10–20 short demo videos ("I cancelled $41/month of AI apps") | Activation (download → AI connected → first dictation or ask within 24h) ≥35%; D1 ≥40%; first D7 read ≥25%; WAU 200–400 | Build a ranked list of consumer pre-seed investors (YC Epstein network, Abstract, Susa, Founders Inc, Pioneer, Precursor, Hustle Fund); no outreach yet |
-| **2. Public launch** | Days 31–45 (Jan 4–18) | Fix the top two activation drop-offs. Public changelog and build-in-public posts (Kim's "momentum") | Product Hunt launch (first full week of January); X, Instagram and TikTok demo series; creator and founder testimonials; invite investor users personally (Granola/Wispr playbook) | 5,000–15,000 downloads; activation ≥40%; WAU 1,500–3,000; D7 ≥25%; ≥30% of new users from referral or organic social; K-factor ≥0.3 | **Betaworks Spring application** (window Dec–Jan; confirm the date). **Day-45 checkpoint** (kill criteria below). Anthology only after the Wispr-conflict framing is settled |
+| **2. Public launch** | Days 31–45 (Jan 4–18) | Fix the top two activation drop-offs. Public changelog and build-in-public posts (Kim's "momentum") | Product Hunt launch (first full week of January); X, Instagram and TikTok demo series; creator and founder testimonials; invite investor users personally (Granola/Wispr playbook) | 5,000–15,000 downloads; activation ≥40%; WAU 1,500–3,000; D7 ≥25%; ≥30% of new users from referral or organic social; K-factor ≥0.3 | **Betaworks Spring application** (window Dec–Jan; confirm the date). **Day-45 checkpoint** (kill criteria below). **Anthology application** (rolling, about 2-week answer) with the vendor-ecosystem framing: fair-use policy, usage-meter data, the Claude-inside-Claude path. Lead with "more valuable Claude plans", not "replace Wispr" |
 | **3. Paywall + X27** | Days 46–60 (Jan 19 – Feb 2) | Pro paywall live with a 7-day trial; annual push. Measure plan-limit errors per user. Meetings v2 (briefs, recaps the user's AI acts on) for Pro | Weekly video cadence; referral rewards; outreach for an OpenAI directory listing (if approved) | WAU 3,000–5,000; WoW growth ≥10% for 3+ weeks after the launch spike; D30 (December cohort) ≥20%; trial→paid ≥8%; ≥20% of payers report cancelling an add-on | **YC X27 application** (estimated early Feb; confirm), with 6–8 weeks of data and the cancellation metric. Optional: Conviction Embed if a cohort opens |
 | **4. Conversion proof + raise decision** | Days 61–90 (Feb 3 – ~Mar 4) | Iterate on pricing ($8 vs $10; annual vs monthly). Decide on Windows (use of funds) and Team (month 6+) | Publish a "$ saved by Cuey users" counter (with consent); second launch beat (Show HN for the on-device engine if R2) | WAU 5,000–10,000; ≥10% WoW sustained; D30 ≥20–25%; free→paid ≥3% of 30-day actives (stretch 5%); ≥25% of payers cancelled an add-on; <10% of actives hit plan limits per week; ≥15% connect 2+ AI sources or local | **Pre-seed:** $0.75–1.5M post-money SAFE, cap about $8–15M, with an accelerator carve-out. Lead candidates: Abstract, Susa, Founders Inc, Pioneer or Precursor, plus consumer operator angels. In parallel: any YC interview, and a **speedrun SR009** out-of-window application (summer start). **If ≥10K WAU at ≥10% WoW with D30 ≥25%:** skip accelerators and raise a seed (a16z consumer, Index, Kleiner, NFDG-type) |
 
