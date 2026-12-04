@@ -1,0 +1,375 @@
+cohort,company,category,num_founders,technical_cofounder,repeat_founder,prior_yc_founder,phd_present,student_or_dropout_present,notable_prior_employers,notable_schools,domain_expert_founder,domain_expertise_note,hq_location,source_url
+W24,Tracecat,AI infra/dev tools/security,2,yes,unknown,unknown,unknown,unknown,Meta;AMD,Imperial,unknown,,"New York City, NY",https://www.ycombinator.com/companies/tracecat
+W24,Agentic Labs,AI infra/dev tools/security,1,yes,no,no,no,no,,,yes,user-engineer: ex-quant ML engineer building dev tools,"New York City, NY",https://www.ycombinator.com/companies/agentic-labs-2
+W24,Pretzel AI,AI infra/dev tools/security,2,yes,unknown,unknown,unknown,unknown,Stripe;Goldman Sachs,IIT,yes,user-engineer: ex-data scientist (Stripe) building data tooling,"Berlin, Germany",https://www.ycombinator.com/companies/pretzel-ai
+W24,Centauri AI,AI infra/dev tools/security,2,yes,yes,no,yes,no,Meta;Airbnb,Stanford,yes,user-engineer: ex-CTO and data-science leaders,San Francisco,https://www.ycombinator.com/companies/centauri-ai
+W24,Hatchet,AI infra/dev tools/security,2,yes,yes,yes,no,no,,Cornell;Penn/Wharton,yes,function: ex-CTOs of infra/devtools startups,"New York City, NY",https://www.ycombinator.com/companies/hatchet-run
+W24,Firebender,AI infra/dev tools/security,1,yes,no,no,no,no,Google;Meta;Microsoft,,yes,user-engineer: ex-trading-infra engineer,San Francisco,https://www.ycombinator.com/companies/firebender
+W24,Decipher AI,AI infra/dev tools/security,2,yes,no,no,no,no,Google,,yes,user-engineer: ex-Google staff engineer and PM,San Francisco,https://www.ycombinator.com/companies/decipher-ai
+W24,Ubicloud,AI infra/dev tools/security,3,yes,yes,yes,no,no,Microsoft,,yes,industry: ex-Azure Postgres leads and Citus founders,San Francisco,https://www.ycombinator.com/companies/ubicloud
+W24,GetCrux,AI infra/dev tools/security,3,yes,no,no,no,no,Bain;Deloitte/Accenture/Big4,IIT,no,,San Francisco,https://www.ycombinator.com/companies/getcrux
+W24,CodeAnt AI,AI infra/dev tools/security,2,yes,no,no,no,no,,IIT,yes,function: security researcher (CVE hunter),San Francisco,https://www.ycombinator.com/companies/codeant-ai
+W24,Nuanced,Consumer,1,yes,no,no,no,no,Microsoft,Waterloo;Oxford,yes,industry: 7 years at GitHub,San Francisco,https://www.ycombinator.com/companies/nuanced
+W24,Rove,Consumer,2,yes,unknown,unknown,unknown,unknown,,Harvard;Penn/Wharton,unknown,,"New York City, NY",https://www.ycombinator.com/companies/rove
+W24,Focal,Consumer,2,yes,no,no,no,no,,Stanford;MIT,no,,San Francisco,https://www.ycombinator.com/companies/focal
+W24,Adapted,Consumer,1,unknown,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/adapted
+W24,Panelytic,Fintech,2,yes,no,no,no,no,Amazon,Duke;UW;UChicago,no,,"New York City, NY",https://www.ycombinator.com/companies/panelytic
+W24,Consul,Fintech,2,yes,yes,no,no,yes,Tesla;Snap,Stanford;Waterloo,yes,industry: brokerage/fintech infrastructure engineer,"New York City, NY",https://www.ycombinator.com/companies/consul
+W24,Silogy,Hardware/robotics/defense/industrial,2,yes,no,no,no,no,HRT,,no,,"New York City, NY",https://www.ycombinator.com/companies/silogy
+W24,Navier AI,Hardware/robotics/defense/industrial,2,yes,no,no,no,no,Tesla;SpaceX,,yes,function: aerospace engineers (SpaceX) building tools for engineers,San Francisco,https://www.ycombinator.com/companies/navier-ai
+W24,Attunement,Healthcare & bio,1,unknown,no,no,no,no,,,unknown,,San Francisco,https://www.ycombinator.com/companies/attunement
+W24,Velorum Therapeutics,Healthcare & bio,2,unknown,no,no,no,no,,,unknown,,San Francisco,https://www.ycombinator.com/companies/velorum-therapeutics
+W24,Sample,Healthcare & bio,2,yes,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/sample
+W24,InQuery,Healthcare & bio,2,yes,no,no,no,no,Citadel;DoorDash,Stanford,no,,"New York City, NY",https://www.ycombinator.com/companies/inquery-2
+W24,sync.,Vertical AI & B2B apps,4,yes,yes,no,yes,no,Microsoft,IIT;Oxford,yes,research: authors of the Wav2Lip lip-sync model,San Francisco,https://www.ycombinator.com/companies/sync-2
+W24,Aftercare,Vertical AI & B2B apps,3,yes,no,no,no,no,Palantir;Datadog,Yale;NYU,no,,"New York City, NY",https://www.ycombinator.com/companies/aftercare
+W24,PartnerHQ,Vertical AI & B2B apps,1,yes,unknown,unknown,unknown,unknown,,,no,,San Francisco,https://www.ycombinator.com/companies/partnerhq
+W24,RetailReady,Vertical AI & B2B apps,2,yes,no,no,no,no,Microsoft;BlackRock/Bridgewater,Georgia Tech;Duke,yes,industry: ex-Stord logistics/fulfillment,San Francisco,https://www.ycombinator.com/companies/retailready
+W24,Senso,Vertical AI & B2B apps,2,yes,no,no,no,no,,,no,,"Toronto, Canada",https://www.ycombinator.com/companies/senso
+W24,Newton,Vertical AI & B2B apps,2,yes,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/newton
+W24,Driver,Vertical AI & B2B apps,2,yes,no,no,yes,no,,Berkeley;UIUC,yes,function: built and sold ML developer platforms,"Austin, TX",https://www.ycombinator.com/companies/driver
+W24,Abel,Vertical AI & B2B apps,2,yes,yes,no,no,no,Netflix;Airbnb,,no,,San Francisco,https://www.ycombinator.com/companies/abel
+W24,Spark,Vertical AI & B2B apps,2,yes,yes,yes,no,no,Apple;Microsoft;Brex,Berkeley;Brown;Northwestern,yes,"industry: decade in energy infrastructure (SunEdison, EVgo, DOE)",unknown,https://www.ycombinator.com/companies/spark
+W24,Indemni,Vertical AI & B2B apps,1,unknown,no,no,no,no,DoorDash,,yes,function: fraud and logistics at DoorDash,San Francisco,https://www.ycombinator.com/companies/indemni
+W24,Glimmer,Vertical AI & B2B apps,2,yes,no,no,no,no,Meta;Amazon;Palantir,UIUC,no,,San Francisco,https://www.ycombinator.com/companies/glimmer
+W24,Datacurve,Vertical AI & B2B apps,2,yes,no,no,no,yes,Google,Waterloo,yes,research: LLM coding-data work with Cohere,San Francisco,https://www.ycombinator.com/companies/datacurve
+S24,Opslane,AI infra/dev tools/security,1,yes,no,no,no,no,Robinhood,,yes,function: infra/incident response engineer at Robinhood,San Francisco,https://www.ycombinator.com/companies/opslane
+S24,Cerulion,AI infra/dev tools/security,1,yes,no,no,no,no,,MIT;Penn/Wharton,yes,research: robot motion-planning research,San Francisco,https://www.ycombinator.com/companies/cerulion
+S24,Pipeshift,AI infra/dev tools/security,3,yes,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/pipeshift
+S24,Sharpe,AI infra/dev tools/security,3,yes,no,no,no,no,Palantir;Jane Street,Dartmouth,yes,industry: ex-Jane Street and HFT engineers,San Francisco,https://www.ycombinator.com/companies/sharpe
+S24,Elevate,AI infra/dev tools/security,1,yes,no,no,no,no,Bain,Harvard;Duke,yes,industry: ex-private-equity investor,"New York City, NY",https://www.ycombinator.com/companies/elevate-2
+S24,cmux,AI infra/dev tools/security,2,yes,no,no,no,no,NASA,Berkeley;Yale,yes,user-engineer: engineers from AI-agent startup,San Francisco,https://www.ycombinator.com/companies/cmux
+S24,Bluedoor,AI infra/dev tools/security,1,yes,no,no,no,no,Microsoft,Dartmouth,no,,"Seattle, WA",https://www.ycombinator.com/companies/bluedoor
+S24,Glasskube,AI infra/dev tools/security,2,yes,no,no,no,no,,,yes,function: Kubernetes/infra engineer,unknown,https://www.ycombinator.com/companies/glasskube
+S24,DreamRP,Consumer,1,yes,no,no,no,no,Meta,Harvard,no,,San Francisco,https://www.ycombinator.com/companies/dreamrp
+S24,Remade,Consumer,4,yes,no,no,no,no,,Cambridge,no,,San Francisco,https://www.ycombinator.com/companies/remade
+S24,ClaimSorted,Fintech,2,yes,yes,no,no,no,,,yes,industry: founded a pet-insurance company,"New York City, NY",https://www.ycombinator.com/companies/claimsorted
+S24,Moreta,Fintech,2,yes,no,no,no,no,Google;Meta;Apple;Uber,Waterloo,yes,industry: ex-Mastercard payments consultant,San Francisco,https://www.ycombinator.com/companies/moreta
+S24,Mineflow,Hardware/robotics/defense/industrial,1,yes,no,no,no,no,Google,CMU,no,,San Francisco,https://www.ycombinator.com/companies/mineflow
+S24,deepsilicon,Hardware/robotics/defense/industrial,1,yes,no,no,no,no,,,no,,San Francisco,https://www.ycombinator.com/companies/deepsilicon
+S24,1849 bio,Hardware/robotics/defense/industrial,2,yes,yes,no,yes,no,,MIT;UW;KAIST,yes,research: synthetic-biology PhDs (MIT),San Francisco,https://www.ycombinator.com/companies/1849-bio
+S24,Azalea Robotics Corporation,Hardware/robotics/defense/industrial,2,yes,no,no,yes,no,Google;DeepMind;Microsoft;YC-backed startup,Northwestern,yes,industry: airline operations finance + robotics PhD,San Francisco,https://www.ycombinator.com/companies/azalea-robotics-corporation
+S24,Autumn Labs,Hardware/robotics/defense/industrial,3,yes,unknown,unknown,unknown,unknown,Google;Apple,Waterloo,yes,function: mechatronics/robotics engineers,San Francisco,https://www.ycombinator.com/companies/autumn-labs
+S24,Pharos,Healthcare & bio,2,yes,no,no,no,no,JPMorgan,,yes,industry: healthcare data science and sepsis research,San Francisco,https://www.ycombinator.com/companies/pharos
+S24,Entropy,Healthcare & bio,1,no,no,no,no,no,McKinsey,,no,,San Francisco,https://www.ycombinator.com/companies/entropy
+S24,Planbase,Healthcare & bio,2,yes,yes,no,yes,no,,UChicago,yes,function: founded a workforce-scheduling startup,San Francisco,https://www.ycombinator.com/companies/planbase
+S24,Serve AI,Vertical AI & B2B apps,2,yes,no,no,no,no,Apple,Berkeley;USC,no,,San Francisco,https://www.ycombinator.com/companies/serve-ai
+S24,Handled,Vertical AI & B2B apps,1,no,unknown,no,no,no,YC-backed startup,Stanford;Dartmouth,yes,industry: e-commerce operations (Peloton),"New York City, NY",https://www.ycombinator.com/companies/handled
+S24,RiskAngle,Vertical AI & B2B apps,2,yes,no,no,no,no,,Columbia,no,,San Francisco,https://www.ycombinator.com/companies/riskangle
+S24,PathPilot,Vertical AI & B2B apps,1,yes,no,no,no,no,,,no,,San Francisco,https://www.ycombinator.com/companies/pathpilot
+S24,David AI,Vertical AI & B2B apps,2,yes,no,no,no,no,Microsoft;McKinsey;Scale AI,,yes,industry: ex-Scale AI (AI training data),San Francisco,https://www.ycombinator.com/companies/david-ai
+S24,Usul,Vertical AI & B2B apps,3,yes,no,no,no,no,Palantir,Stanford;Michigan,yes,industry: ex-Palantir/MITRE government work,San Francisco,https://www.ycombinator.com/companies/usul
+S24,Abel Police,Vertical AI & B2B apps,1,yes,yes,no,no,no,,,no,,San Francisco,https://www.ycombinator.com/companies/abel-police
+S24,Titanio,Vertical AI & B2B apps,4,yes,yes,yes,no,no,,,yes,industry: ran a grocery-delivery startup buying from distributors,San Francisco,https://www.ycombinator.com/companies/titanio
+S24,Fazeshift,Vertical AI & B2B apps,2,yes,yes,no,no,no,BCG;Military,MIT;Harvard,yes,function: fintech back-office automation,San Francisco,https://www.ycombinator.com/companies/fazeshift
+S24,Lilac Labs,Vertical AI & B2B apps,2,yes,no,no,no,no,Tesla,Berkeley,no,,San Francisco,https://www.ycombinator.com/companies/lilac-labs
+S24,DigitalCarbon,Vertical AI & B2B apps,2,yes,unknown,unknown,unknown,unknown,YC-backed startup,,no,,San Francisco,https://www.ycombinator.com/companies/digitalcarbon
+S24,Poka Labs,Vertical AI & B2B apps,2,yes,no,no,no,no,Meta,Harvard,yes,industry: specialty-chemicals industry,San Francisco,https://www.ycombinator.com/companies/poka-labs
+S24,Kura AI,Vertical AI & B2B apps,2,yes,no,no,no,no,Google;Meta,,yes,"user-engineer: ML-ops/infra engineers (Google, Meta)",San Francisco,https://www.ycombinator.com/companies/kura-ai
+S24,Ficra,Vertical AI & B2B apps,2,yes,yes,unknown,unknown,unknown,Apple,Stanford;CMU,no,,San Francisco,https://www.ycombinator.com/companies/ficra
+F24,Struct,AI infra/dev tools/security,2,yes,no,no,no,no,Microsoft,Berkeley;Georgia Tech,yes,function: ex-LinkedIn reliability/observability lead,San Francisco,https://www.ycombinator.com/companies/struct-ai
+F24,Capy,AI infra/dev tools/security,2,yes,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/capy
+F24,Alex,AI infra/dev tools/security,1,yes,no,no,no,no,Google;Meta;Apple;YC-backed startup,,yes,function: iOS engineer building an Xcode coding agent,San Francisco,https://www.ycombinator.com/companies/alex
+F24,vly.ai,AI infra/dev tools/security,1,yes,yes,no,no,yes,,,no,,San Francisco,https://www.ycombinator.com/companies/vly-ai-2
+F24,Riveter,AI infra/dev tools/security,1,no,no,no,no,no,,,no,,San Francisco,https://www.ycombinator.com/companies/riveter
+F24,Variant,AI infra/dev tools/security,2,yes,yes,no,no,no,Block/Square;Cruise,,yes,function: VP product design building creative tools,San Francisco,https://www.ycombinator.com/companies/variant
+F24,Gecko Security,AI infra/dev tools/security,2,yes,no,no,no,no,,Imperial,yes,"function: security researcher (UK intelligence), competitive hacker","London, United Kingdom",https://www.ycombinator.com/companies/gecko-security
+F24,Ryvn,AI infra/dev tools/security,2,yes,no,no,no,no,Palantir,,yes,function: built Palantir's internal deployment platform,"New York City, NY",https://www.ycombinator.com/companies/ryvn
+F24,Cekura,AI infra/dev tools/security,3,yes,no,no,no,no,Google,IIT;ETH Zurich,no,,San Francisco,https://www.ycombinator.com/companies/cekura-ai
+F24,Synth,AI infra/dev tools/security,1,yes,yes,no,no,no,,Yale,yes,research: AI-agent research scientist (Basis),San Francisco,https://www.ycombinator.com/companies/synth-3
+F24,Streamable,Consumer,2,yes,unknown,unknown,unknown,unknown,,,unknown,,"Los Angeles, CA",https://www.ycombinator.com/companies/streamable
+F24,HYBRD,Consumer,4,yes,no,no,no,no,Amazon,Harvard,yes,industry: ex-WHOOP product/growth leaders and endurance athletes,Boston,https://www.ycombinator.com/companies/hybrd
+F24,Freestyle,Consumer,1,unknown,no,no,no,no,,,unknown,,San Francisco,https://www.ycombinator.com/companies/freestyle-ai
+F24,attimet,Fintech,2,yes,no,no,no,yes,Optiver/IMC/SIG,Yale,yes,"industry: ex-HFT quants (Optiver, DRW)",San Francisco,https://www.ycombinator.com/companies/attimet
+F24,Keye,Fintech,3,yes,yes,no,no,no,Goldman Sachs;Deloitte/Accenture/Big4,Waterloo;Penn/Wharton;Toronto,yes,industry: investment banking and M&A deal platforms,"New York City, NY",https://www.ycombinator.com/companies/keye
+F24,Forerunner,Hardware/robotics/defense/industrial,2,yes,no,no,no,yes,SpaceX;Anduril;NASA,Stanford,yes,industry: ex-SpaceX/Anduril engineers serving aerospace,"Los Angeles, CA",https://www.ycombinator.com/companies/forerunner
+F24,Consus,Hardware/robotics/defense/industrial,1,yes,no,no,no,no,SpaceX,MIT,yes,industry: launched government satellites at SpaceX (ITAR),San Francisco,https://www.ycombinator.com/companies/consus
+F24,RiskCube,Hardware/robotics/defense/industrial,1,yes,no,no,no,no,,,yes,"industry: licensed insurance broker, ex-WTW/Munich Re",San Francisco,https://www.ycombinator.com/companies/riskcube
+F24,Durate,Healthcare & bio,2,yes,no,no,no,no,,,no,,San Francisco,https://www.ycombinator.com/companies/durate
+F24,Raycaster,Healthcare & bio,1,yes,no,no,no,no,Uber,Stanford,no,,"New York City, NY",https://www.ycombinator.com/companies/raycaster
+F24,Careforce,Healthcare & bio,1,unknown,no,no,no,no,,Northwestern,yes,industry: led AI orgs at UnitedHealthcare/Optum; clinical informatics,San Francisco,https://www.ycombinator.com/companies/careforce
+F24,HealthSpark,Healthcare & bio,1,unknown,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/healthspark
+F24,Metreecs,Vertical AI & B2B apps,3,yes,yes,no,no,no,,Columbia;Polytechnique,yes,industry: ran a leather-goods retail brand; forecasting modeller,"Paris, France",https://www.ycombinator.com/companies/metreecs
+F24,Luthor,Vertical AI & B2B apps,1,yes,no,no,no,no,Block/Square,,yes,function: risk/compliance engineer at Square,San Francisco,https://www.ycombinator.com/companies/luthor
+F24,Crouton,Vertical AI & B2B apps,1,yes,no,no,no,no,Palantir;Military,,no,,"New York City, NY",https://www.ycombinator.com/companies/crouton
+F24,Sandra AI,Vertical AI & B2B apps,3,yes,no,no,no,no,McKinsey;Bain,MIT;HEC;Polytechnique,yes,function: call-center/BPO consulting,"Paris, France",https://www.ycombinator.com/companies/sandra-ai
+F24,Vespper,Vertical AI & B2B apps,2,yes,no,no,no,no,Google,,no,,"Tel Aviv-Yafo, Israel",https://www.ycombinator.com/companies/vespper
+F24,ArchiLabs,Vertical AI & B2B apps,2,yes,yes,no,no,no,Meta;YC-backed startup,CMU,yes,industry: ran homebuilding businesses; built a CAD tool,San Francisco,https://www.ycombinator.com/companies/archilabs
+F24,Laminar,Vertical AI & B2B apps,2,yes,unknown,unknown,unknown,unknown,Google;DeepMind,,no,,San Francisco,https://www.ycombinator.com/companies/laminar-com
+F24,Beglaubigt.de,Vertical AI & B2B apps,2,yes,yes,no,no,no,,,yes,function: led 150+ M&A transactions; KYC founder,Germany,https://www.ycombinator.com/companies/beglaubigtde
+F24,Melder,Vertical AI & B2B apps,2,unknown,no,no,no,no,Google;Bain,,no,,"New York City, NY",https://www.ycombinator.com/companies/melder
+F24,Karmen,Vertical AI & B2B apps,2,yes,no,no,no,no,,Imperial,yes,industry: engineer at construction-scheduling AI startup (nPlan),San Francisco,https://www.ycombinator.com/companies/karmen
+F24,General Learning,Vertical AI & B2B apps,3,yes,unknown,unknown,unknown,yes,,Stanford,no,,"Hong Kong, Hong Kong",https://www.ycombinator.com/companies/general-learning
+F24,Galini,Vertical AI & B2B apps,2,yes,no,no,no,no,McKinsey;BlackRock/Bridgewater,Penn/Wharton,no,,San Francisco,https://www.ycombinator.com/companies/galini
+W25,Flowtel,AI infra/dev tools/security,1,unknown,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/flowtel
+W25,Promptless,AI infra/dev tools/security,2,yes,no,no,no,yes,,Stanford;Yale,yes,function: product/eng leader who maintained API docs,San Francisco,https://www.ycombinator.com/companies/promptless
+W25,Artil,AI infra/dev tools/security,1,unknown,yes,no,no,no,,,no,,"London, United Kingdom",https://www.ycombinator.com/companies/artil
+W25,Browser Use,AI infra/dev tools/security,2,yes,yes,no,no,no,,Cambridge;ETH Zurich,yes,"function: process-automation R&D, web-scraping",San Francisco,https://www.ycombinator.com/companies/browser-use
+W25,Subtrace,AI infra/dev tools/security,2,yes,no,no,no,no,Google;Microsoft,Waterloo;IIT,yes,function: Google Kubernetes/GKE infra monitoring engineer,San Francisco,https://www.ycombinator.com/companies/subtrace
+W25,Onlook,AI infra/dev tools/security,1,no,no,no,no,no,,,yes,function: professional designer (the user),San Francisco,https://www.ycombinator.com/companies/onlook
+W25,Mundo AI,AI infra/dev tools/security,4,yes,unknown,unknown,unknown,unknown,,,yes,research: pretraining data (Cohere) and tokenization (Hugging Face),"Vancouver, Canada",https://www.ycombinator.com/companies/mundo-ai
+W25,Macadamia,AI infra/dev tools/security,1,yes,unknown,unknown,unknown,unknown,,,unknown,,"Amsterdam, Netherlands",https://www.ycombinator.com/companies/macadamia
+W25,Osmosis,AI infra/dev tools/security,2,yes,yes,unknown,unknown,unknown,ByteDance/TikTok,,no,,San Francisco,https://www.ycombinator.com/companies/osmosis
+W25,Lucid,Consumer,1,yes,yes,no,no,yes,,,no,,San Francisco,https://www.ycombinator.com/companies/lucid
+W25,Karoo,Fintech,3,yes,unknown,unknown,unknown,unknown,,,yes,industry: ex-Lendable head of US loans and capital markets,"Toronto, Canada",https://www.ycombinator.com/companies/karoo
+W25,Karsa,Fintech,2,yes,no,no,no,no,,,yes,industry: crypto/Ethereum infrastructure,"New York City, NY",https://www.ycombinator.com/companies/karsa
+W25,Vantel,Fintech,2,yes,yes,no,no,yes,Amazon;Microsoft;McKinsey;Military,UW;KTH,yes,industry: former insurance claims analyst,"Stockholm, Sweden",https://www.ycombinator.com/companies/vantel
+W25,Stillwind,Hardware/robotics/defense/industrial,2,yes,unknown,unknown,unknown,unknown,,ETH Zurich,no,,"Zürich, Switzerland",https://www.ycombinator.com/companies/stillwind
+W25,Mentra,Hardware/robotics/defense/industrial,2,yes,no,no,no,yes,,MIT,yes,research: built open-source smart glasses (MIT Media Lab),San Francisco,https://www.ycombinator.com/companies/mentra
+W25,Axal,Hardware/robotics/defense/industrial,2,unknown,unknown,unknown,unknown,unknown,,,yes,function: electronics builder for aerospace customers,San Francisco,https://www.ycombinator.com/companies/axal
+W25,Pave Robotics,Hardware/robotics/defense/industrial,1,yes,no,no,no,no,,Stanford,no,,San Francisco,https://www.ycombinator.com/companies/pave-robotics
+W25,Reditus Space,Hardware/robotics/defense/industrial,2,yes,no,unknown,unknown,yes,NASA,Georgia Tech,yes,research: space-systems PhD; NASA/Space Force reentry work,"Atlanta, GA",https://www.ycombinator.com/companies/reditus-space
+W25,HealthKey,Healthcare & bio,1,no,no,no,no,no,Amazon;YC-backed startup,,no,,"Austin, TX",https://www.ycombinator.com/companies/healthkey
+W25,Mecha Health,Healthcare & bio,4,yes,no,no,yes,yes,,Harvard;Cambridge;UCL,yes,industry: medical doctor + medical-imaging ML PhDs,"Dallas, TX",https://www.ycombinator.com/companies/mecha-health
+W25,Alice.tech,Vertical AI & B2B apps,1,yes,no,no,no,no,McKinsey,Imperial;LSE,no,,"Copenhagen, Denmark",https://www.ycombinator.com/companies/alice-tech
+W25,Outlit,Vertical AI & B2B apps,2,yes,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/outlit
+W25,Bezel,Vertical AI & B2B apps,1,yes,no,no,no,no,,,no,,"New York City, NY",https://www.ycombinator.com/companies/bezel
+W25,Cenote,Vertical AI & B2B apps,2,yes,no,no,no,no,Google;YC-backed startup,Waterloo;Yale,no,,San Francisco,https://www.ycombinator.com/companies/cenote
+W25,Operand,Vertical AI & B2B apps,3,unknown,unknown,unknown,unknown,unknown,,,unknown,,"New York City, NY",https://www.ycombinator.com/companies/operand
+W25,Fuse AI,Vertical AI & B2B apps,2,yes,no,no,no,no,,,yes,function: GTM strategy/ops at Deel,San Francisco,https://www.ycombinator.com/companies/fuse-ai
+W25,Outship,Vertical AI & B2B apps,2,yes,no,no,no,no,,Berkeley,no,,San Francisco,https://www.ycombinator.com/companies/outship
+W25,Woz,Vertical AI & B2B apps,2,yes,yes,yes,unknown,yes,,MIT,yes,user-engineer: engineering leader and prior YC founder,San Francisco,https://www.ycombinator.com/companies/woz
+W25,Bluebook,Vertical AI & B2B apps,1,yes,unknown,unknown,unknown,unknown,,,unknown,,"Stockholm, Sweden",https://www.ycombinator.com/companies/bluebook
+W25,Tweeks.io,Vertical AI & B2B apps,2,yes,no,no,no,no,IBM;Pinterest,MIT,no,,San Francisco,https://www.ycombinator.com/companies/tweeksio
+W25,Peppr AI,Vertical AI & B2B apps,2,yes,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/peppr-ai
+W25,YouShift,Vertical AI & B2B apps,2,yes,no,no,no,no,Google,Harvard,no,,"New York City, NY",https://www.ycombinator.com/companies/youshift
+W25,Leaping AI,Vertical AI & B2B apps,2,yes,no,no,no,no,BCG,,no,,San Francisco,https://www.ycombinator.com/companies/leaping-ai
+W25,Riviera,Vertical AI & B2B apps,2,yes,no,no,no,no,Amazon;SpaceX,Stanford;Berkeley,no,,San Francisco,https://www.ycombinator.com/companies/riviera
+X25,Cotool,AI infra/dev tools/security,3,yes,no,no,no,no,,,unknown,,San Francisco,https://www.ycombinator.com/companies/cotool
+X25,mlop,AI infra/dev tools/security,1,yes,unknown,unknown,unknown,unknown,,,unknown,,"London, United Kingdom",https://www.ycombinator.com/companies/mlop
+X25,Paper Instruments,AI infra/dev tools/security,3,unknown,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/paper-instruments
+X25,Jeevy Fabrication,AI infra/dev tools/security,2,yes,no,no,no,yes,SpaceX,Stanford;MIT;Princeton,yes,industry: led SpaceX cryogenic-systems team managing welders,"Cleburne, TX",https://www.ycombinator.com/companies/jeevy-fabrication
+X25,Vybe,AI infra/dev tools/security,2,yes,yes,yes,no,no,Meta,,yes,user-engineer: engineering leaders; prior YC founder selling to CTOs,San Francisco,https://www.ycombinator.com/companies/vybe
+X25,Besimple AI,AI infra/dev tools/security,2,yes,no,no,no,no,Meta;Microsoft,MIT,yes,industry: led Meta's GenAI annotation team,San Francisco,https://www.ycombinator.com/companies/besimple-ai
+X25,Keiki,AI infra/dev tools/security,2,yes,yes,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/keiki
+X25,Human Behavior,AI infra/dev tools/security,1,unknown,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/human-behavior
+X25,Airweave,AI infra/dev tools/security,2,yes,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/airweave
+X25,Kairos,AI infra/dev tools/security,1,yes,no,no,no,no,,CMU,no,,"Clarksville, MD",https://www.ycombinator.com/companies/kairos
+X25,Method,AI infra/dev tools/security,1,unknown,unknown,unknown,unknown,unknown,,,unknown,,"New York City, NY",https://www.ycombinator.com/companies/method
+X25,Clidey,AI infra/dev tools/security,2,yes,no,no,no,no,Palantir,,no,,San Francisco,https://www.ycombinator.com/companies/clidey
+X25,Willow,Consumer,1,yes,no,no,no,no,,Stanford,no,,San Francisco,https://www.ycombinator.com/companies/willow
+X25,Chestnut,Fintech,1,yes,yes,no,no,no,,,yes,industry: previous startup built mortgage-lending system of record,San Francisco,https://www.ycombinator.com/companies/chestnut
+X25,IRBC,Fintech,2,yes,yes,no,no,no,,,no,,"New York City, NY",https://www.ycombinator.com/companies/irbc
+X25,Bramante,Hardware/robotics/defense/industrial,1,unknown,unknown,unknown,unknown,unknown,,,unknown,,Boston,https://www.ycombinator.com/companies/bramante
+X25,Atum Works,Hardware/robotics/defense/industrial,3,unknown,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/atum-works
+X25,GroundControl,Hardware/robotics/defense/industrial,2,yes,yes,no,no,no,,,yes,industry: 8 years in family PCB-manufacturing business,San Francisco,https://www.ycombinator.com/companies/groundcontrol
+X25,Photonium,Hardware/robotics/defense/industrial,2,yes,unknown,unknown,unknown,unknown,,Stanford;Harvard,yes,research: quantum computing/computational physics,"New York City, NY",https://www.ycombinator.com/companies/photonium
+X25,Foundation Industries,Hardware/robotics/defense/industrial,1,unknown,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/foundation-industries
+X25,Pelica,Healthcare & bio,2,yes,no,no,no,no,Google,,no,,San Francisco,https://www.ycombinator.com/companies/pelica
+X25,Adentris,Healthcare & bio,3,yes,yes,yes,no,no,,,no,,San Francisco,https://www.ycombinator.com/companies/adentris
+X25,throxy,Vertical AI & B2B apps,2,unknown,unknown,unknown,unknown,unknown,,,unknown,,"London, United Kingdom",https://www.ycombinator.com/companies/throxy
+X25,Cactus,Vertical AI & B2B apps,2,yes,yes,yes,no,no,,,no,,San Francisco,https://www.ycombinator.com/companies/oncactus
+X25,Bluejay,Vertical AI & B2B apps,2,yes,no,no,no,no,Amazon,UIUC,yes,"function: built AI-agent platforms (AWS Bedrock, Microsoft Copilot)",San Francisco,https://www.ycombinator.com/companies/bluejay
+X25,Vesence,Vertical AI & B2B apps,2,no,no,no,no,no,,,no,,San Francisco,https://www.ycombinator.com/companies/vesence
+X25,Aviro,Vertical AI & B2B apps,2,unknown,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/aviro
+X25,YouLearn,Vertical AI & B2B apps,3,yes,no,no,no,no,,,yes,industry: education content creator and AI teacher,San Francisco,https://www.ycombinator.com/companies/youlearn
+X25,Bond,Vertical AI & B2B apps,1,unknown,no,no,no,no,,,unknown,,San Francisco,https://www.ycombinator.com/companies/bond
+X25,Code Four,Vertical AI & B2B apps,2,yes,unknown,unknown,unknown,unknown,,MIT,no,,San Francisco,https://www.ycombinator.com/companies/code-four
+X25,Flott HQ,Vertical AI & B2B apps,2,yes,unknown,unknown,unknown,unknown,,,unknown,,"Paris, France",https://www.ycombinator.com/companies/flott-hq
+X25,Auctor,Vertical AI & B2B apps,3,yes,unknown,unknown,unknown,unknown,,,unknown,,"New York City, NY",https://www.ycombinator.com/companies/auctor
+X25,Combinely,Vertical AI & B2B apps,2,yes,unknown,unknown,unknown,unknown,Google;Deloitte/Accenture/Big4,,yes,industry: ex-Deloitte accountant/adviser,"London, United Kingdom",https://www.ycombinator.com/companies/combinely
+X25,Kirana AI,Vertical AI & B2B apps,2,yes,unknown,unknown,unknown,unknown,Optiver/IMC/SIG,,unknown,,"New York City, NY",https://www.ycombinator.com/companies/kirana-ai
+S25,Metis,AI infra/dev tools/security,3,yes,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/metis
+S25,traceroot,AI infra/dev tools/security,1,yes,no,no,no,no,Meta,Stanford,yes,"user-engineer: founding engineer at kumo.ai, Meta researcher",San Francisco,https://www.ycombinator.com/companies/traceroot
+S25,Monte,AI infra/dev tools/security,2,yes,unknown,unknown,unknown,unknown,,Harvard,no,,San Francisco,https://www.ycombinator.com/companies/monte
+S25,Preseen,AI infra/dev tools/security,2,unknown,unknown,unknown,yes,yes,,Princeton,no,,San Francisco,https://www.ycombinator.com/companies/preseen
+S25,truthsystems,AI infra/dev tools/security,2,yes,no,no,no,no,Deloitte/Accenture/Big4,Stanford,yes,research: agentic-compliance research at Stanford Law,San Francisco,https://www.ycombinator.com/companies/truthsystems
+S25,KERNEL,AI infra/dev tools/security,2,yes,yes,yes,no,no,,,yes,user-engineer: former CTO of Clever,San Francisco,https://www.ycombinator.com/companies/kernel
+S25,AgentMail,AI infra/dev tools/security,3,yes,unknown,unknown,unknown,unknown,Nvidia;Optiver/IMC/SIG,,no,,San Francisco,https://www.ycombinator.com/companies/agentmail
+S25,Autosana,AI infra/dev tools/security,2,yes,yes,no,no,no,,Maryland,yes,user-engineer: mobile-startup engineers,San Francisco,https://www.ycombinator.com/companies/autosana
+S25,Pangolin,AI infra/dev tools/security,2,yes,no,no,no,no,,,yes,function: networking/connectivity engineers,"New York City, NY",https://www.ycombinator.com/companies/pangolin
+S25,idler,AI infra/dev tools/security,3,yes,no,no,no,no,Meta,,no,,San Francisco,https://www.ycombinator.com/companies/idler
+S25,Costream,Consumer,2,yes,yes,no,no,yes,,Cornell,no,,San Francisco,https://www.ycombinator.com/companies/costream
+S25,cocreate,Consumer,2,yes,no,no,no,no,DeepMind,Stanford,yes,function: media-production studio operator,San Francisco,https://www.ycombinator.com/companies/cocreate
+S25,Conviction,Fintech,2,yes,no,no,no,no,,Columbia,no,,San Francisco,https://www.ycombinator.com/companies/conviction
+S25,Ruvo,Fintech,2,yes,yes,no,no,no,Uber;YC-backed startup,,no,,"São Paulo, Brazil",https://www.ycombinator.com/companies/ruvo
+S25,Flai,Hardware/robotics/defense/industrial,3,yes,no,no,no,no,Netflix;Uber;YC-backed startup,,no,,San Francisco,https://www.ycombinator.com/companies/flai
+S25,Nexa Labs,Hardware/robotics/defense/industrial,2,yes,no,no,no,no,,Caltech,yes,research: medical-device/biosensor engineer,San Francisco,https://www.ycombinator.com/companies/nexa-labs
+S25,Normal,Hardware/robotics/defense/industrial,2,yes,no,no,no,no,,Waterloo,no,,San Francisco,https://www.ycombinator.com/companies/normal
+S25,Duranium,Hardware/robotics/defense/industrial,2,yes,no,no,no,no,McKinsey,Stanford,yes,research: molten-salt electrolysis; DoD reshoring adviser,San Francisco,https://www.ycombinator.com/companies/duranium
+S25,Wedge,Healthcare & bio,2,yes,no,no,no,no,Nvidia;Intel,Stanford;Berkeley,yes,research: health-AI research at Stanford/Hopkins,San Francisco,https://www.ycombinator.com/companies/wedge
+S25,Blank Bio,Healthcare & bio,3,yes,no,no,yes,no,Amazon;Pinterest,Waterloo;Toronto,yes,research: AI drug discovery (Valence) and RNA-model PhDs,San Francisco,https://www.ycombinator.com/companies/blank-bio
+S25,Mimos,Vertical AI & B2B apps,1,yes,no,no,no,no,Microsoft,,no,,"New York City, NY",https://www.ycombinator.com/companies/mimos
+S25,args,Vertical AI & B2B apps,2,yes,unknown,unknown,unknown,unknown,,,unknown,,"New York City, NY",https://www.ycombinator.com/companies/args
+S25,Socratix AI,Vertical AI & B2B apps,2,yes,no,no,no,no,DoorDash;Cruise,MIT;IIT;UCLA,yes,function: built fraud models/agents at DoorDash and Unit21,San Francisco,https://www.ycombinator.com/companies/socratix-ai
+S25,Rebulk,Vertical AI & B2B apps,2,yes,no,no,no,no,,,yes,industry: ag supply-chain logistics product lead,"Olathe, KS",https://www.ycombinator.com/companies/rebulk
+S25,Monarcha,Vertical AI & B2B apps,2,yes,no,no,no,yes,,Cornell,no,,"New York City, NY",https://www.ycombinator.com/companies/monarcha
+S25,Maximal,Vertical AI & B2B apps,2,yes,no,no,no,no,Amazon,Columbia;Cornell;USC,yes,industry: logistics career,San Francisco,https://www.ycombinator.com/companies/maximal
+S25,Liva AI,Vertical AI & B2B apps,2,yes,unknown,unknown,unknown,unknown,,MIT;Caltech,no,,San Francisco,https://www.ycombinator.com/companies/liva-ai
+S25,EffiGov,Vertical AI & B2B apps,2,yes,unknown,unknown,unknown,unknown,,Duke,yes,industry: former White House and city-government staff,San Francisco,https://www.ycombinator.com/companies/effigov
+S25,Altur,Vertical AI & B2B apps,2,yes,unknown,unknown,unknown,unknown,,,unknown,,"Mexico City, Mexico",https://www.ycombinator.com/companies/altur
+S25,Wayline,Vertical AI & B2B apps,1,yes,yes,yes,no,no,Microsoft,,no,,San Francisco,https://www.ycombinator.com/companies/wayline
+S25,The Prompting Company,Vertical AI & B2B apps,3,yes,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/the-prompting-company
+S25,Closera,Vertical AI & B2B apps,2,yes,no,no,no,no,Google;BCG,Stanford;MIT;Harvard,no,,"New York City, NY",https://www.ycombinator.com/companies/closera
+S25,PARES AI,Vertical AI & B2B apps,1,yes,no,no,no,no,,MIT,yes,industry: ran a $500M real-estate fund,"Los Angeles, CA",https://www.ycombinator.com/companies/pares-ai
+S25,Synthetic Society,Vertical AI & B2B apps,2,yes,unknown,unknown,unknown,yes,,MIT;Columbia,no,,"New York City, NY",https://www.ycombinator.com/companies/synthetic-society
+F25,The Context Company,AI infra/dev tools/security,2,yes,no,no,no,no,Google,Berkeley,yes,user-engineer: engineers at Mintlify/Google,San Francisco,https://www.ycombinator.com/companies/the-context-company
+F25,Hyperspell,AI infra/dev tools/security,2,unknown,yes,unknown,unknown,unknown,,,yes,"function: 15 years in AI/ML, 4x founder",San Francisco,https://www.ycombinator.com/companies/hyperspell
+F25,AtlasGrid,AI infra/dev tools/security,3,yes,yes,yes,no,no,Meta,Waterloo,yes,"user-engineer: Dropbox tech lead, Meta AI-infra engineer",San Francisco,https://www.ycombinator.com/companies/atlasgrid
+F25,Antigen,AI infra/dev tools/security,2,yes,no,no,no,yes,Google;Tesla,UChicago,no,,San Francisco,https://www.ycombinator.com/companies/antigen
+F25,Aspect,AI infra/dev tools/security,3,yes,no,no,no,no,,,yes,industry: all founders came from a post-production company,"New York City, NY",https://www.ycombinator.com/companies/aspect-inc
+F25,Bolna AI,AI infra/dev tools/security,2,yes,no,no,no,no,,,no,,"Bengaluru, India",https://www.ycombinator.com/companies/bolna-ai
+F25,Locus,AI infra/dev tools/security,1,unknown,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/locus
+F25,Lemma,AI infra/dev tools/security,2,yes,no,no,no,no,,USC,unknown,,San Francisco,https://www.ycombinator.com/companies/uselemma
+F25,AirCaps AI,AI infra/dev tools/security,2,yes,no,no,no,no,,MIT;Yale;Cornell,yes,research: speech-recognition thesis research,San Francisco,https://www.ycombinator.com/companies/aircaps-ai
+F25,Compyle,AI infra/dev tools/security,2,yes,no,no,no,no,YC-backed startup,Johns Hopkins,yes,user-engineer: early engineer at an AI startup,San Francisco,https://www.ycombinator.com/companies/compyle
+F25,Fifth Door,Consumer,2,yes,yes,yes,unknown,unknown,,,no,,San Francisco,https://www.ycombinator.com/companies/fifth-door
+F25,Miniswap,Consumer,2,yes,no,no,yes,no,,Cambridge,no,,San Francisco,https://www.ycombinator.com/companies/miniswap
+F25,Evie,Consumer,2,yes,unknown,unknown,unknown,unknown,,Berkeley,no,,San Francisco,https://www.ycombinator.com/companies/evie
+F25,Fernstone,Fintech,2,yes,no,no,no,no,Google;BCG,UChicago;Vanderbilt,no,,"New York City, NY",https://www.ycombinator.com/companies/fernstone
+F25,Sava Trust Company,Fintech,2,yes,yes,yes,no,no,,,no,,"New York City, NY",https://www.ycombinator.com/companies/sava-trust-company
+F25,Prox,Hardware/robotics/defense/industrial,2,unknown,yes,unknown,unknown,unknown,,,unknown,,"Hawthorne, CA",https://www.ycombinator.com/companies/prox
+F25,Philon,Hardware/robotics/defense/industrial,1,unknown,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/philon
+F25,Piggy Robotics,Hardware/robotics/defense/industrial,2,yes,yes,no,yes,yes,,Oxford,no,,"London, United Kingdom",https://www.ycombinator.com/companies/piggy-robotics
+F25,Tornyol,Hardware/robotics/defense/industrial,2,yes,no,no,no,no,,,yes,function: aerial guidance/navigation and sonar engineer,"Paris, France",https://www.ycombinator.com/companies/tornyol
+F25,Rovi Health,Healthcare & bio,2,yes,no,no,no,no,,Cornell;UChicago,yes,industry: ex-GM of Cedar patient-billing products,"New York City, NY",https://www.ycombinator.com/companies/rovi-health
+F25,Remedy,Healthcare & bio,2,unknown,unknown,unknown,unknown,unknown,,Michigan,unknown,,unknown,https://www.ycombinator.com/companies/remedy
+F25,Nucleo,Healthcare & bio,2,yes,no,no,yes,no,Apple,Stanford;IIT;EPFL,yes,research: AI-for-healthcare researchers (Stanford Medicine),San Francisco,https://www.ycombinator.com/companies/nucleo
+F25,Zavo,Vertical AI & B2B apps,2,unknown,unknown,unknown,unknown,unknown,,,unknown,,"London, United Kingdom",https://www.ycombinator.com/companies/zavo
+F25,item,Vertical AI & B2B apps,2,yes,yes,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/item
+F25,Sorce,Vertical AI & B2B apps,2,yes,unknown,unknown,unknown,unknown,JPMorgan,,no,,San Francisco,https://www.ycombinator.com/companies/sorce
+F25,Automax.ai,Vertical AI & B2B apps,1,yes,no,no,no,yes,,,no,,San Francisco,https://www.ycombinator.com/companies/automax-ai
+F25,Hypercubic,Vertical AI & B2B apps,2,yes,no,no,no,no,Apple,Stanford,no,,San Francisco,https://www.ycombinator.com/companies/hypercubic
+F25,Boom AI,Vertical AI & B2B apps,3,yes,yes,yes,no,yes,,,yes,industry: built a LatAm e-commerce BNPL platform,"Mexico City, Mexico",https://www.ycombinator.com/companies/boom-ai
+F25,Imagine AI,Vertical AI & B2B apps,2,yes,no,no,no,no,,Berkeley;UCSD,no,,San Francisco,https://www.ycombinator.com/companies/imagine-ai
+F25,Bravi,Vertical AI & B2B apps,2,yes,yes,no,no,no,,Berkeley;EPFL,yes,industry: runs an online rolling-shutter business,"New York City, NY",https://www.ycombinator.com/companies/bravi
+F25,Karumi,Vertical AI & B2B apps,2,yes,yes,no,no,no,IBM;YC-backed startup,,no,,unknown,https://www.ycombinator.com/companies/karumi
+F25,Specific Labs,Vertical AI & B2B apps,2,yes,yes,no,unknown,unknown,Coinbase;Intel;YC-backed startup,,no,,San Francisco,https://www.ycombinator.com/companies/specific-labs
+F25,Bluma,Vertical AI & B2B apps,2,yes,no,no,no,yes,Amazon;Zoox,Waterloo,no,,San Francisco,https://www.ycombinator.com/companies/bluma
+F25,Mayflower,Vertical AI & B2B apps,2,yes,no,no,no,no,,Stanford,no,,San Francisco,https://www.ycombinator.com/companies/mayflower
+W26,Zatanna,AI infra/dev tools/security,2,yes,unknown,unknown,unknown,unknown,,,yes,function: anti-bot bypass engineer,San Francisco,https://www.ycombinator.com/companies/zatanna
+W26,Wayco,AI infra/dev tools/security,1,yes,yes,no,no,no,,,no,,"New York City, NY",https://www.ycombinator.com/companies/wayco
+W26,Lexius,AI infra/dev tools/security,2,yes,yes,no,no,no,,Berkeley,yes,research: computer-vision research,San Francisco,https://www.ycombinator.com/companies/lexius
+W26,RunAnywhere,AI infra/dev tools/security,2,yes,no,no,no,no,Amazon;Microsoft,,no,,San Francisco,https://www.ycombinator.com/companies/runanywhere
+W26,Orthogonal,AI infra/dev tools/security,2,yes,no,no,no,no,Google;Amazon;Coinbase,,no,,San Francisco,https://www.ycombinator.com/companies/orthogonal
+W26,The Token Company,AI infra/dev tools/security,1,unknown,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/the-token-company
+W26,Salus,AI infra/dev tools/security,1,yes,no,no,no,no,,Stanford,no,,San Francisco,https://www.ycombinator.com/companies/salus
+W26,Parameter,AI infra/dev tools/security,3,yes,no,no,no,no,Amazon;AMD,Waterloo,no,,San Francisco,https://www.ycombinator.com/companies/parameter
+W26,Agentic Fabriq,AI infra/dev tools/security,2,yes,no,no,no,yes,,MIT,no,,San Francisco,https://www.ycombinator.com/companies/agentic-fabriq
+W26,Pocket,Consumer,2,yes,yes,no,no,no,,,yes,industry: built an open-source AI note-taking device,San Francisco,https://www.ycombinator.com/companies/pocket
+W26,Proximitty,Fintech,2,yes,no,no,no,no,McKinsey;Bloomberg,,yes,industry: fincrime lead at Taptap Send; McKinsey bank-risk adviser,San Francisco,https://www.ycombinator.com/companies/proximitty
+W26,Maywood,Fintech,3,yes,yes,unknown,unknown,unknown,BCG,MIT;Penn/Wharton,yes,industry: ex-Blackstone,"New York City, NY",https://www.ycombinator.com/companies/maywood
+W26,Unifold,Fintech,3,yes,yes,no,no,no,,Columbia;Cornell;Cambridge,yes,industry: co-founded a wallet platform acquired by MoonPay,"New York City, NY",https://www.ycombinator.com/companies/unifold
+W26,AxionOrbital Space,Hardware/robotics/defense/industrial,2,yes,no,no,yes,no,,Harvard,yes,industry: ex-ISRO; CV-research PhD,San Francisco,https://www.ycombinator.com/companies/axionorbital-space
+W26,Hlabs,Hardware/robotics/defense/industrial,1,unknown,yes,yes,no,no,,,unknown,,"Austin, TX",https://www.ycombinator.com/companies/hlabs
+W26,Ventura,Hardware/robotics/defense/industrial,2,yes,yes,no,no,no,BCG,Harvard;Imperial,yes,industry: founded and exited SaaS for wholesale distributors,San Francisco,https://www.ycombinator.com/companies/ventura
+W26,DAIVIN!,Hardware/robotics/defense/industrial,1,yes,no,no,no,no,Military,,yes,research: inventor of tankless dive gear,San Francisco,https://www.ycombinator.com/companies/daivin
+W26,Seeing Systems,Hardware/robotics/defense/industrial,2,yes,no,no,no,no,Jane Street,Cambridge,yes,industry: built EOD training hardware for defense,"London, United Kingdom",https://www.ycombinator.com/companies/seeing-systems
+W26,Squid,Hardware/robotics/defense/industrial,2,yes,yes,no,no,no,Amazon;BCG,Cambridge,yes,industry: Octopus Energy and National Grid,"London, United Kingdom",https://www.ycombinator.com/companies/squid
+W26,Janeen,Healthcare & bio,1,no,no,no,no,no,Uber,,no,,San Francisco,https://www.ycombinator.com/companies/janeen
+W26,Patientdesk.ai,Healthcare & bio,3,yes,no,no,no,no,,,no,,San Francisco,https://www.ycombinator.com/companies/patientdeskai
+W26,Prana,Healthcare & bio,3,yes,yes,no,no,yes,,Berkeley;Johns Hopkins,yes,industry: physician co-founder,San Francisco,https://www.ycombinator.com/companies/prana-health
+W26,Turnstone,Vertical AI & B2B apps,2,yes,no,no,no,no,Qualcomm;YC-backed startup,Berkeley,no,,San Francisco,https://www.ycombinator.com/companies/turnstone
+W26,InventoryQuant,Vertical AI & B2B apps,1,yes,no,no,no,no,,,no,,San Francisco,https://www.ycombinator.com/companies/inventoryquant
+W26,EigenPal,Vertical AI & B2B apps,2,yes,yes,no,no,no,,MIT;Imperial,no,,San Francisco,https://www.ycombinator.com/companies/eigenpal
+W26,Emdash,Vertical AI & B2B apps,1,yes,yes,yes,no,no,,Stanford;MIT,yes,research: software-performance research (MIT CSAIL),San Francisco,https://www.ycombinator.com/companies/emdash
+W26,Polymorph,Vertical AI & B2B apps,1,yes,no,no,no,no,Meta;Scale AI,,no,,San Francisco,https://www.ycombinator.com/companies/polymorph
+W26,Q2Q,Vertical AI & B2B apps,1,unknown,unknown,unknown,unknown,unknown,,Penn/Wharton,unknown,,San Francisco,https://www.ycombinator.com/companies/q2q
+W26,Cardboard,Vertical AI & B2B apps,2,yes,no,no,no,no,YC-backed startup,BITS Pilani,yes,function: creative-tooling engineer,"Bengaluru, India",https://www.ycombinator.com/companies/cardboard
+W26,VOYGR,Vertical AI & B2B apps,2,yes,no,no,no,no,Google;Meta;Apple;McKinsey,Harvard,yes,industry: ex-Google Maps product strategy,San Francisco,https://www.ycombinator.com/companies/voygr
+W26,OpenSpec,Vertical AI & B2B apps,1,yes,no,no,no,no,,,yes,user-engineer: engineering team lead (Q-CTRL),San Francisco,https://www.ycombinator.com/companies/openspec
+W26,AutoSitu,Vertical AI & B2B apps,2,yes,no,no,no,no,,Georgia Tech;Michigan,yes,industry: urban planning and architecture background,unknown,https://www.ycombinator.com/companies/autositu
+W26,Cardinal,Vertical AI & B2B apps,2,yes,yes,yes,no,yes,Meta;Nvidia;DoorDash,MIT;Harvard,no,,San Francisco,https://www.ycombinator.com/companies/trycardinal-ai
+W26,FullSeam,Vertical AI & B2B apps,3,yes,yes,yes,no,no,,UIUC;Oxford,yes,industry: co-founded property-tax software company,unknown,https://www.ycombinator.com/companies/fullseam
+X26,Atrisa,AI infra/dev tools/security,3,yes,unknown,unknown,yes,unknown,,IIT;Wisconsin,yes,industry: ex-Texas Instruments and KLA semiconductor engineers,San Francisco,https://www.ycombinator.com/companies/atrisa
+X26,Replicas,AI infra/dev tools/security,2,yes,no,no,no,no,IBM;Shopify,,yes,"user-engineer: engineers from Helicone, Cohere, Shopify",San Francisco,https://www.ycombinator.com/companies/replicas
+X26,Paradev (formerly Superset),AI infra/dev tools/security,3,yes,yes,yes,no,no,Google;Amazon,,yes,user-engineer: ex-CTOs and engineers of devtool startups,San Francisco,https://www.ycombinator.com/companies/paradev
+X26,elbic (formerly KugelAudio),AI infra/dev tools/security,2,yes,yes,no,no,no,,,no,,"Berlin, Germany",https://www.ycombinator.com/companies/elbic
+X26,Tolmo,AI infra/dev tools/security,2,yes,unknown,unknown,no,no,Apple;Datadog;YC-backed startup,,yes,function: led security products at Datadog/Sqreen,San Francisco,https://www.ycombinator.com/companies/tolmo
+X26,Current,AI infra/dev tools/security,1,unknown,no,no,no,no,,,no,,"New York City, NY",https://www.ycombinator.com/companies/current
+X26,LightSprint,AI infra/dev tools/security,3,yes,yes,no,no,no,Meta;Microsoft,NUS,yes,"user-engineer: ex-CTO BitGo, head of eng Chainlink",San Francisco,https://www.ycombinator.com/companies/lightsprint
+X26,Result,Consumer,2,yes,unknown,unknown,unknown,yes,,Georgia Tech,no,,"Mumbai, India",https://www.ycombinator.com/companies/result
+X26,Gravy,Fintech,2,yes,yes,unknown,unknown,unknown,BlackRock/Bridgewater,,yes,industry: ex-BlackRock iShares,"London, United Kingdom",https://www.ycombinator.com/companies/gravy
+X26,River Markets,Fintech,2,yes,no,no,no,no,BlackRock/Bridgewater,Berkeley,yes,industry: ex-BlackRock quant and options market-maker,San Francisco,https://www.ycombinator.com/companies/river-markets
+X26,Kinro,Fintech,3,yes,unknown,unknown,unknown,unknown,DeepMind;Meta,,no,,San Francisco,https://www.ycombinator.com/companies/kinro
+X26,Surtr Defense Systems,Hardware/robotics/defense/industrial,2,yes,no,no,no,no,Anduril,,yes,industry: Anduril/Shield AI counter-UAS autonomy engineers,"Los Angeles, CA",https://www.ycombinator.com/companies/surtr-defense-systems
+X26,Enjamb Labs,Hardware/robotics/defense/industrial,2,yes,no,no,no,no,,,no,,San Francisco,https://www.ycombinator.com/companies/enjamb-labs
+X26,Advanced Metal Research,Hardware/robotics/defense/industrial,3,yes,yes,no,no,no,NASA,,yes,industry: former welding foreman; NASA engineer,"Los Angeles, CA",https://www.ycombinator.com/companies/advanced-metal-research
+X26,"PerfectBit, Inc.",Hardware/robotics/defense/industrial,2,yes,no,no,yes,no,Meta,Stanford;Columbia,yes,research: Meta foundation-model research leaders,San Francisco,https://www.ycombinator.com/companies/perfectbit-inc
+X26,shotwell.ai,Hardware/robotics/defense/industrial,4,yes,yes,no,no,no,Tesla;YC-backed startup,MIT,yes,industry: humanoid-robot and Tesla self-driving engineers,San Francisco,https://www.ycombinator.com/companies/shotwellai
+X26,BayMachines,Hardware/robotics/defense/industrial,unknown,unknown,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/baymachines
+X26,FinalDose,Healthcare & bio,3,yes,yes,no,yes,no,,Oxford,yes,research: Oxford oncology/biochemistry PhDs,"London, United Kingdom",https://www.ycombinator.com/companies/finaldose
+X26,Juno,Healthcare & bio,2,yes,no,no,no,no,,Oxford;UCL,yes,industry: built NHS medical chatbots,"London, United Kingdom",https://www.ycombinator.com/companies/juno-chat
+X26,Lumius,Healthcare & bio,2,yes,no,no,yes,no,,Duke,yes,research: ultrasound-imaging PhDs,"Durham, NC",https://www.ycombinator.com/companies/lumius
+X26,Rudus,Vertical AI & B2B apps,2,yes,no,no,no,no,Amazon;Apple;Airbnb;NASA;Lockheed/Boeing/Northrop/Raytheon,UIUC,no,,San Francisco,https://www.ycombinator.com/companies/rudus
+X26,Paper Star,Vertical AI & B2B apps,3,yes,no,no,no,no,Apple,MIT,no,,San Francisco,https://www.ycombinator.com/companies/paper-star
+X26,Kinect,Vertical AI & B2B apps,2,yes,yes,no,no,no,Google;Anduril,UCLA,yes,industry: Google Commerce; ran a small e-commerce brand,San Francisco,https://www.ycombinator.com/companies/kinect
+X26,Lab0,Vertical AI & B2B apps,3,yes,no,no,no,no,YC-backed startup,IIT,no,,"Bengaluru, India",https://www.ycombinator.com/companies/lab0
+X26,Multiplier,Vertical AI & B2B apps,2,yes,no,no,no,no,BlackRock/Bridgewater,Princeton,yes,industry: built LLM investment systems at Bridgewater,"New York City, NY",https://www.ycombinator.com/companies/multiplier
+X26,Amboras,Vertical AI & B2B apps,2,yes,yes,no,no,no,,ETH Zurich,yes,industry: former six-figure-MRR e-commerce founders,San Francisco,https://www.ycombinator.com/companies/amboras
+X26,Asendia AI,Vertical AI & B2B apps,2,yes,no,no,no,no,Google,TUM,no,,San Francisco,https://www.ycombinator.com/companies/asendia-ai
+X26,Antinuous,Vertical AI & B2B apps,1,unknown,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/antinuous
+X26,InstaAgent,Vertical AI & B2B apps,2,unknown,yes,unknown,unknown,unknown,,Cornell;Oxford,no,,San Francisco,https://www.ycombinator.com/companies/instaagent
+X26,FluxCap,Vertical AI & B2B apps,4,yes,unknown,no,no,no,Palantir,,yes,industry: former senior DOJ antitrust officials,"Washington, DC",https://www.ycombinator.com/companies/fluxcap
+X26,Maquoketa Research,Vertical AI & B2B apps,3,yes,unknown,unknown,unknown,unknown,,,unknown,,"Elk Grove Village, IL",https://www.ycombinator.com/companies/maquoketa-research
+X26,Ontora,Vertical AI & B2B apps,3,yes,yes,no,no,no,Google,Stanford,yes,function: enterprise AI consulting,"Berlin, Germany",https://www.ycombinator.com/companies/ontora
+X26,Wakeshift,Vertical AI & B2B apps,1,yes,yes,yes,no,no,Airbnb;YC (visiting partner),,yes,user-engineer: prior YC founder and Airbnb T&S engineer,San Francisco,https://www.ycombinator.com/companies/wakeshift
+X26,Andco,Vertical AI & B2B apps,3,yes,yes,yes,no,no,Google;McKinsey;IBM;Oracle,,no,,San Francisco,https://www.ycombinator.com/companies/andco
+S26,Click,AI infra/dev tools/security,1,yes,no,no,no,no,,,yes,user-engineer: Ethereum distributed-systems engineer,San Francisco,https://www.ycombinator.com/companies/click
+S26,Decawork,AI infra/dev tools/security,2,yes,yes,no,no,no,Nvidia,IIT;BITS Pilani,yes,function: built AI compliance platform at Barclays,San Francisco,https://www.ycombinator.com/companies/decawork
+S26,Traceforce,AI infra/dev tools/security,2,yes,no,no,yes,no,Microsoft,MIT;Berkeley,yes,function: led ransomware-protection products at Clumio,San Francisco,https://www.ycombinator.com/companies/traceforce
+S26,Parasma,AI infra/dev tools/security,1,yes,no,no,no,no,,,no,,San Francisco,https://www.ycombinator.com/companies/parasma
+S26,Rindler,AI infra/dev tools/security,2,yes,no,no,no,yes,,MIT,yes,user-engineer: ML engineer at Roblox; LLM research,Boston,https://www.ycombinator.com/companies/rindler
+S26,CueBench,AI infra/dev tools/security,3,unknown,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/cuebench
+S26,Verdict Machine,AI infra/dev tools/security,3,yes,yes,yes,no,no,Military,MIT;NYU;INSEAD,yes,industry: led blockchain security at Check Point,"Tel Aviv-Yafo, Israel",https://www.ycombinator.com/companies/verdict-machine
+S26,Executor,AI infra/dev tools/security,1,yes,no,no,no,no,Microsoft,,yes,user-engineer: engineer at Vercel/Microsoft,San Francisco,https://www.ycombinator.com/companies/executor
+S26,Tsenta,Consumer,2,yes,no,no,no,no,,,no,,San Francisco,https://www.ycombinator.com/companies/tsenta
+S26,Qlo,Fintech,2,yes,yes,no,no,yes,,,yes,industry: built a commercial-insurance marketplace,San Francisco,https://www.ycombinator.com/companies/qlo
+S26,PRINCEPS,Fintech,2,yes,yes,no,no,no,,Oxford,yes,industry: data-centre project finance,"London, United Kingdom",https://www.ycombinator.com/companies/princeps
+S26,SubVysion,Hardware/robotics/defense/industrial,2,yes,no,no,no,no,,Penn/Wharton,no,,San Francisco,https://www.ycombinator.com/companies/subvysion
+S26,Dream,Hardware/robotics/defense/industrial,2,yes,no,no,no,no,Amazon,UVA,unknown,,San Francisco,https://www.ycombinator.com/companies/dream
+S26,Induction Labs,Hardware/robotics/defense/industrial,2,unknown,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/induction-labs
+S26,Ekho Labs,Hardware/robotics/defense/industrial,1,yes,no,no,no,no,,,no,,"New York City, NY",https://www.ycombinator.com/companies/ekho-labs
+S26,Exosat,Hardware/robotics/defense/industrial,1,yes,yes,no,no,no,,,yes,industry: 2x space-tech founder who launched satellites,San Francisco,https://www.ycombinator.com/companies/exosat
+S26,Control Seat,Hardware/robotics/defense/industrial,2,yes,no,no,no,yes,Amazon;Microsoft;Tesla;SpaceX,Dartmouth,no,,San Francisco,https://www.ycombinator.com/companies/control-seat
+S26,Marengo,Hardware/robotics/defense/industrial,2,yes,yes,no,no,no,,Cambridge;Delft,yes,industry: AI engineer at a nuclear/energy EPC; built data-center infra,San Francisco,https://www.ycombinator.com/companies/marengo
+S26,Ultrasonium,Hardware/robotics/defense/industrial,4,yes,yes,no,yes,yes,,MIT,yes,research: MIT advanced-manufacturing and materials research,Boston,https://www.ycombinator.com/companies/ultrasonium
+S26,Waddle Labs,Hardware/robotics/defense/industrial,2,unknown,no,no,no,no,,,unknown,,Boston,https://www.ycombinator.com/companies/waddle-labs
+S26,Datoric,Hardware/robotics/defense/industrial,2,yes,no,no,no,no,,NYU;UChicago,no,,San Francisco,https://www.ycombinator.com/companies/datoric
+S26,Allia Health,Healthcare & bio,2,yes,no,no,no,yes,,Oxford,no,,San Francisco,https://www.ycombinator.com/companies/allia-health
+S26,Avoca Systems,Healthcare & bio,2,yes,yes,no,no,no,,,no,,San Francisco,https://www.ycombinator.com/companies/avoca-systems
+S26,Evergrove,Healthcare & bio,2,yes,no,no,no,no,Microsoft,Waterloo,yes,industry: AI lead at commercial-insurance broker Newfront,"New York City, NY",https://www.ycombinator.com/companies/evergrove
+S26,Bizmark,Vertical AI & B2B apps,2,yes,no,no,no,no,Amazon;Intel,Stanford;Georgia Tech;UChicago,yes,"industry: ops/optimization at manufacturers (Intel, J&J)",San Francisco,https://www.ycombinator.com/companies/bizmark
+S26,Bear,Vertical AI & B2B apps,2,yes,no,no,no,yes,,,no,,"Helsinki, Finland",https://www.ycombinator.com/companies/bear-inc
+S26,Perceptron ML,Vertical AI & B2B apps,2,yes,yes,no,no,yes,Nvidia,Stanford;Brown,no,,San Francisco,https://www.ycombinator.com/companies/perceptron-ml
+S26,Marker,Vertical AI & B2B apps,3,yes,yes,yes,no,no,,Berkeley,no,,San Francisco,https://www.ycombinator.com/companies/marker
+S26,Pango,Vertical AI & B2B apps,2,yes,yes,no,no,yes,,,yes,industry: e-commerce entrepreneur for 7 years,"Stockholm, Sweden",https://www.ycombinator.com/companies/pango
+S26,Peer,Vertical AI & B2B apps,2,yes,no,no,no,yes,Apple;IBM,MIT,yes,industry: built voice agents for trucking fleets (Waylens),San Francisco,https://www.ycombinator.com/companies/peer
+S26,Locke,Vertical AI & B2B apps,1,no,no,no,no,no,Deloitte/Accenture/Big4,,yes,industry: White House and Deloitte policy staff,San Francisco,https://www.ycombinator.com/companies/locke
+S26,Kebra,Vertical AI & B2B apps,2,yes,no,no,no,no,Microsoft,Berkeley,no,,San Francisco,https://www.ycombinator.com/companies/kebra
+S26,Financial Datasets,Vertical AI & B2B apps,1,yes,no,no,no,no,Airbnb,,yes,function: built popular open-source financial-agent projects,"New York City, NY",https://www.ycombinator.com/companies/financial-datasets
+S26,Poth Labs,Vertical AI & B2B apps,1,yes,no,no,no,no,,,no,,San Francisco,https://www.ycombinator.com/companies/poth-labs
+F26,Papaya,AI infra/dev tools/security,3,yes,no,no,no,no,Amazon;IBM,Harvard;Michigan,yes,function: built agent-evaluation workflows at Amazon,San Francisco,https://www.ycombinator.com/companies/papaya
+F26,Alkera AI,AI infra/dev tools/security,2,yes,no,no,no,no,HRT;Ramp,Yale,no,,San Francisco,https://www.ycombinator.com/companies/alkera-ai
+F26,herdr,AI infra/dev tools/security,1,yes,no,no,no,no,,,yes,user-engineer: led AI engineering teams,"Ankara, Turkey",https://www.ycombinator.com/companies/herdr
+F26,RouterPlus,AI infra/dev tools/security,2,yes,no,no,no,no,,IIT,no,,San Francisco,https://www.ycombinator.com/companies/routerplus
+F26,Agent Relay,AI infra/dev tools/security,2,yes,yes,no,no,no,YC-backed startup,Columbia;Cornell,yes,user-engineer: founder of Tailwind; founding engineer at Nango,San Francisco,https://www.ycombinator.com/companies/agent-relay
+F26,Mirrors,AI infra/dev tools/security,2,yes,no,no,no,yes,,UT Austin;Purdue,yes,research: published research on LLM failures,San Francisco,https://www.ycombinator.com/companies/mirrors
+F26,ORO AI,AI infra/dev tools/security,2,yes,no,no,no,no,Amazon,Waterloo;Toronto,no,,San Francisco,https://www.ycombinator.com/companies/oro-ai
+F26,Synara,AI infra/dev tools/security,unknown,unknown,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/synara
+F26,Vyra,Consumer,2,yes,no,no,no,no,,Brown,yes,industry: creator and 7-year freelance video editor,San Francisco,https://www.ycombinator.com/companies/vyra
+F26,Light Anchor,Consumer,2,unknown,unknown,unknown,unknown,unknown,YC-backed startup,,unknown,,San Francisco,https://www.ycombinator.com/companies/light-anchor
+F26,Versine,Fintech,3,yes,no,no,no,no,Amazon;Stripe;Databricks,,yes,industry: payments engineer at Stripe Connect,San Francisco,https://www.ycombinator.com/companies/versine
+F26,Ageospatial,Fintech,1,yes,no,no,no,no,,,yes,function: mapping/GIS specialist,San Francisco,https://www.ycombinator.com/companies/ageospatial
+F26,Outworld Labs,Hardware/robotics/defense/industrial,2,yes,no,no,no,no,DeepMind;NASA,Berkeley;Oxford,yes,"research: robotics research (BAIR, Oxford, DeepMind)",San Francisco,https://www.ycombinator.com/companies/outworld-labs
+F26,Degla Inc,Hardware/robotics/defense/industrial,2,yes,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/degla-inc
+F26,Vorelios,Hardware/robotics/defense/industrial,2,yes,no,no,no,yes,,,no,,San Francisco,https://www.ycombinator.com/companies/vorelios
+F26,Ailit,Hardware/robotics/defense/industrial,2,yes,no,no,no,no,,KTH,yes,industry: certified battery-electric ferry at Candela,San Francisco,https://www.ycombinator.com/companies/ailit
+F26,Viraj Aero,Hardware/robotics/defense/industrial,2,yes,no,no,no,no,YC-backed startup,Polytechnique,yes,industry: aerospace propulsion and 120MW power projects,unknown,https://www.ycombinator.com/companies/viraj-aero
+F26,Confetti,Hardware/robotics/defense/industrial,2,yes,unknown,unknown,unknown,unknown,,Stanford;Penn/Wharton,no,,San Francisco,https://www.ycombinator.com/companies/confetti
+F26,Lark,Hardware/robotics/defense/industrial,2,yes,yes,yes,no,yes,,Toronto;NYU,yes,industry: agentic systems for industrial supply chain (Traba),San Francisco,https://www.ycombinator.com/companies/lark-2
+F26,Open Actuation,Hardware/robotics/defense/industrial,1,unknown,no,no,no,no,,,unknown,,"Los Angeles, CA",https://www.ycombinator.com/companies/open-actuation
+F26,twentyfour26,Hardware/robotics/defense/industrial,2,yes,unknown,unknown,unknown,unknown,,UIUC,unknown,,San Francisco,https://www.ycombinator.com/companies/twentyfour26
+F26,Axonnic,Hardware/robotics/defense/industrial,2,yes,unknown,unknown,unknown,unknown,,Oxford,yes,research: HD-sEMG research; PCB development,San Francisco,https://www.ycombinator.com/companies/axonnic
+F26,Keres,Hardware/robotics/defense/industrial,2,yes,no,no,no,no,Military,,yes,industry: 11-year USAF fighter pilot; Boom Supersonic production,"Denver, CO",https://www.ycombinator.com/companies/keres
+F26,Ordo Labs,Healthcare & bio,3,yes,yes,no,no,no,,NUS;KTH,yes,industry: co-founded pharma-authentication platform,San Francisco,https://www.ycombinator.com/companies/ordo-labs
+F26,BioDelivera,Healthcare & bio,2,yes,yes,no,yes,no,,,yes,research: drug-delivery PhD research,San Francisco,https://www.ycombinator.com/companies/biodelivera
+F26,Petrichor,Vertical AI & B2B apps,2,unknown,unknown,unknown,unknown,unknown,,,unknown,,San Francisco,https://www.ycombinator.com/companies/petrichor
+F26,Organizely,Vertical AI & B2B apps,2,yes,yes,no,no,no,Meta,,yes,industry: owned and ran a US keyboard factory,San Francisco,https://www.ycombinator.com/companies/organizely
+F26,Capveon,Vertical AI & B2B apps,2,yes,yes,no,no,no,YC-backed startup,,no,,San Francisco,https://www.ycombinator.com/companies/capveon
+F26,SE3 Labs,Vertical AI & B2B apps,3,yes,yes,unknown,unknown,unknown,McKinsey,Dartmouth,yes,industry: co-founded quadruped-robot deployment company,San Francisco,https://www.ycombinator.com/companies/se3-labs
+F26,Metalcraft,Vertical AI & B2B apps,2,yes,no,unknown,yes,no,,Princeton,yes,research: Princeton computational-biology PhD,San Francisco,https://www.ycombinator.com/companies/metalcraft
+F26,The Agentic Data Co.,Vertical AI & B2B apps,2,unknown,unknown,no,unknown,unknown,YC-backed startup,,unknown,,San Francisco,https://www.ycombinator.com/companies/the-agentic-data-co
+F26,Native,Vertical AI & B2B apps,3,yes,yes,no,no,no,,MIT,yes,industry: 15 years in marketing; co-founded B2B marketing platform,San Francisco,https://www.ycombinator.com/companies/native
+F26,Neomatter,Vertical AI & B2B apps,2,yes,unknown,unknown,unknown,yes,,,no,,San Francisco,https://www.ycombinator.com/companies/neomatter
+F26,Hickory & Company,Vertical AI & B2B apps,1,yes,yes,yes,no,no,,,yes,industry: co-founded an online bank (Seis),"Salt Lake City, UT",https://www.ycombinator.com/companies/hickory-and-company
